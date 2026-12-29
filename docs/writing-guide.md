@@ -103,9 +103,41 @@
 
 動きの前後は２〜３コマ、関係は矢印、数値の比較は表やグラフ、操作位置は実際の画面を選びます。図の中は短いラベルに絞ります。代替テキストには絵の内容、キャプションには読者が比べる点を書きます。グラフの軸と単位、矢印の向き、機体基準の左右、図とコードの値を照合してください。
 
+## セットアップとPDF出力
+
+### 初回（セットアップとPDF出力）
+
+Node.js 22.12.0 以上を用意し、リポジトリのルートで実行します。
+
+```sh
+npm ci
+npx playwright install --only-shell chromium
+npm run build
+```
+
+### 2回目以降（PDF出力）
+
+```sh
+npm run build
+```
+
+PDFは `dist/isaaclab-book.pdf` に出力されます。全章PDFを公開するときは、確認済みの出力を [docs/isaaclab-book.pdf](isaaclab-book.pdf) にコピーして原稿と一緒にコミットします。執筆中は `npm run preview` でブラウザーに表示できます。
+
+<details>
+<summary>原稿・図版・組版の設定</summary>
+
+- 原稿は `chapters/` のMarkdownを編集します。新しい章は `vivliostyle.config.js` の `entry` に掲載順で追加します。
+- 図版は `assets/` に置き、原稿から `../assets/` で参照します。Mermaidのコードブロックは自動でSVGに変換されます。
+- 文字サイズや余白は `book.css` で調整します。
+- Linuxで日本語フォントがない場合は、Noto Sans CJK JPとNoto Serif CJK JPをインストールしてください。
+
+[Vivliostyle CLI公式ドキュメント](https://docs.vivliostyle.org/ja/cli/)
+
+</details>
+
 ## 仕上げの確認
 
-[READMEのセットアップ](../README.md)を済ませ、ルートで `npm run build` を実行します。`dist/isaaclab-book.pdf` を開き、今回のページと前後のページを原寸と見開きの両方で見ます。
+`dist/isaaclab-book.pdf` を開き、今回のページと前後のページを原寸と見開きの両方で見ます。
 
 - [ ] 見出しの語尾だけが折り返されていない。図とキャプション、問いと選択肢が離れていない。
 - [ ] 印刷サイズでラベルやコードが読める。表の最終列が切れず、不要な空白ページがない。
