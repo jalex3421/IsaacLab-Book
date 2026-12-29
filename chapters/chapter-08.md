@@ -11,7 +11,7 @@
 **図8-1 学びの段階（概念図）**
 
 ```mermaid
-flowchart LR
+flowchart TB
  A["1 起動"] --> B["2 場面"] --> C["3 モデル"] --> D["4 制御の基礎"] --> E["5 学習"] --> F["6 実機"]
  subgraph NOW["本書の範囲"]
  A

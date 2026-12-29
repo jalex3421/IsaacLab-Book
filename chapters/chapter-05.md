@@ -80,14 +80,17 @@ flowchart LR
 **図5-2 リンクと関節（概念図）**
 
 ```mermaid
-flowchart LR
+flowchart TB
  subgraph W["車輪型"]
+  direction TB
   W1["車体リンク"] --- W2(("回転関節")) --- W3["車輪リンク"]
  end
  subgraph A["アーム"]
+  direction TB
   A1["床に固定"] --- A2(("関節")) --- A3["腕リンク"]
  end
  subgraph Q["四足歩行"]
+  direction TB
   Q1["自由に動く胴体"] --- Q2(("脚の関節")) --- Q3["脚リンク"]
  end
 ```

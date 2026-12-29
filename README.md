@@ -20,3 +20,20 @@ Pythonを少し触った人のためのシミュレーション入門の初稿�
 
 
 原稿内に対象バージョン、参考資料、図版の出典と実行確認の状況を記載しています。
+
+## 執筆とPDF出力
+
+Node.js 22.12.0 以上が必要です。リポジトリのルートで依存関係をインストールします。
+
+```sh
+npm ci
+npx playwright install --only-shell chromium
+```
+
+`npm run preview` でブラウザーに組版結果を表示します。`npm run build` で表紙と目次付きのA5判PDFを `dist/isaaclab-book.pdf` に出力します。初回実行時は、Vivliostyleが使用するブラウザーのダウンロードに時間がかかる場合があります。
+
+原稿は `chapters/` のMarkdownを編集します。章を追加したら、`vivliostyle.config.js` の `entry` に掲載順で登録してください。本文の図版は `assets/` に置き、原稿から `../assets/` で始まる相対パスで参照します。文字サイズや余白などの組版は `book.css` で調整できます。
+
+`mermaid` のコードブロックは、プレビューとPDFのどちらでもSVG図に変換されます。Linuxで日本語フォントがない場合は、Noto Sans CJK JPとNoto Serif CJK JPをインストールしてください。
+
+[Vivliostyle CLI公式ドキュメント](https://docs.vivliostyle.org/ja/cli/)

@@ -13,9 +13,11 @@
 ```mermaid
 flowchart TB
  subgraph R["実機"]
+  direction TB
   R1["動かす"] --> R2["転ぶ"] --> R3["人が安全を確認して戻す"]
  end
  subgraph S["シミュレーション"]
+  direction TB
   S1["動かす"] --> S2["終了条件を判定"] --> S3["初期状態へリセット"] --> S1
  end
 ```
@@ -35,7 +37,7 @@ Isaac Labは、ロボット学習の実験環境を作るためのオープン�
 **図1-2 タスクの材料（概念図）**
 
 ```mermaid
-flowchart TB
+flowchart LR
  T["タスク<br/>達成したいことを数値で決める"]
  R["ロボット<br/>車輪・関節"] --> T
  E["地形と物体<br/>床・障害物"] --> T

@@ -94,7 +94,7 @@ USDは **Universal Scene Description** の略で、ピクサー・アニメー�
 **図3-2 Primのパスと3Dの対応（概念図）**
 
 ```mermaid
-flowchart LR
+flowchart TB
  A["/World"] --> B["/World/Robot"]
  B --> C["/World/Robot/Link"]
  B -. "このPrimを選択" .-> V["3D画面のロボット全体"]
