@@ -421,3 +421,21 @@ body:not(.chapter) > .level2 > h2 {
 #目次 + ul li:nth-child(odd) {
   background: var(--light);
 }
+
+.ch-2 h3 {
+  break-before: page;
+  margin: 0 0 4mm;
+  font-size: 13pt;
+}
+.ch-2 h4.new { margin-top: 0; }
+.ch-2 pre { font-size: 8.5pt; line-height: 1.5; }
+.ch-2 .route {
+  display: flex;
+  font: bold 9pt/7mm var(--sans);
+  color: var(--navy);
+  margin-bottom: 4mm;
+  gap: 1mm;
+}
+.ch-2 .route span { flex: 1; text-align: center; background: var(--light); }
+.ch-2 .route .here { background: var(--accent); color: white; }
+.ch-2 .qr { float: right; width: 26mm; margin-left: 3mm; }
