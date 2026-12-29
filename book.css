@@ -1,174 +1,365 @@
 @page {
-  margin: 17mm 15mm 19mm;
-  font: 8pt "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
-  color: #444;
-}
-
-@page :left {
-  margin-right: 18mm;
-
+  margin: 16mm 16mm 17mm;
+  font:
+    bold 8pt "Noto Sans CJK JP",
+    sans-serif;
+  color: #192638;
+  @top-left {
+    content: "ISAAC LAB     /     ROBOT LEARNING";
+    letter-spacing: 0.1em;
+    color: #177969;
+    font-size: 7pt;
+  }
+  @top-right {
+    content: string(chapter, first);
+    font-weight: normal;
+  }
   @bottom-left {
-    content: counter(page) "　│　" string(chapter, first);
+    content: counter(page, decimal-leading-zero);
+    font-size: 9pt;
   }
-}
-
-@page :right {
-  margin-left: 18mm;
-
   @bottom-right {
-    content: string(chapter, first) "　│　" counter(page);
+    content: "NVIDIA Isaac Labではじめるロボット学習";
+    font-weight: normal;
+    font-size: 7pt;
+  }
+  @left-top {
+    margin-right: 6mm;
+    content: string(chapterNo, first);
+    margin-top: 24mm;
+    height: 9mm;
+    width: 9mm;
+    background: #187969;
+    color: white;
+    text-align: center;
+    border-radius: 0 4mm 4mm 0;
   }
 }
-
-html {
-  --ink: #171717;
-  --rule: #aaa;
-  --paper-tint: #f2f2f2;
-  --heading-font: "Hiragino Sans", "Noto Sans CJK JP", "Noto Sans JP", "Yu Gothic", sans-serif;
-  font-family: "Hiragino Mincho ProN", "Noto Serif CJK JP", "Noto Serif JP", "Yu Mincho", serif;
-  font-size: 10pt;
-  line-height: 1.7;
-  line-break: strict;
-  overflow-wrap: anywhere;
-  color: var(--ink);
+@page :right {
+  @left-top {
+    content: none;
+  }
+  @right-top {
+    margin-left: 6mm;
+    content: string(chapterNo, first);
+    margin-top: 24mm;
+    height: 9mm;
+    width: 9mm;
+    background: #187969;
+    color: white;
+    text-align: center;
+    border-radius: 4mm 0 0 4mm;
+  }
+  @bottom-right {
+    content: counter(page, decimal-leading-zero);
+    font-weight: bold;
+    font-size: 9pt;
+  }
+  @bottom-left {
+    content: "NVIDIA Isaac Labではじめるロボット学習";
+    font-weight: normal;
+    font-size: 7pt;
+  }
 }
-
+@page :first {
+  @left-top {
+    content: none;
+  }
+  @right-top {
+    content: none;
+  }
+}
+:root {
+  --navy: #192638;
+  --accent: #187969;
+  --light: #e4f5f0;
+  --sans: "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+  font:
+    10pt/1.72 "Hiragino Mincho ProN",
+    "Noto Serif CJK JP",
+    serif;
+  color: #222d36;
+  line-break: strict;
+}
 body {
   margin: 0;
 }
-
 p {
-  margin: 0.7em 0;
+  margin: 0.66em 0;
   orphans: 2;
   widows: 2;
 }
-
-h1, h2, h3, h4 {
-  font-family: var(--heading-font);
-  line-height: 1.36;
+h1,
+h2,
+h3,
+h4,
+strong,
+b,
+th,
+figcaption,
+.label,
+.goal,
+.cap {
+  font-family: var(--sans);
+  color: var(--navy);
+}
+h1,
+h2,
+h3,
+h4,
+.cap {
   break-after: avoid;
 }
-
-body > .level2 > h2,
-body > .level1 > h1,
-nav[role="doc-toc"] h2 {
-  string-set: chapter content();
-  margin: 0 0 14mm;
-  padding-top: 9mm;
-  border-top: 0.65pt solid var(--ink);
-  font-size: 19pt;
-  text-align: right;
-  text-wrap: balance;
+body.chapter h2 {
+  string-set: chapter attr(data-running-title);
+  font-size: 18pt;
+  background: var(--light);
+  margin: 0 0 6mm;
+  line-height: 27mm;
+  border-top: 1.3mm solid var(--navy);
 }
-
-.chapter-number {
-  display: block;
-  margin-bottom: 4mm;
-  font: 16pt "Hiragino Mincho ProN", "Noto Serif CJK JP", serif;
-  letter-spacing: 0.1em;
+h2 span {
+  string-set: chapterNo content();
+  display: inline-block;
+  text-align: center;
+  vertical-align: middle;
+  width: 27mm;
+  margin-right: 7mm;
+  color: white;
+  background: var(--accent);
+  font: bold 31pt/27mm var(--sans);
 }
-
-body > .level1 > h1 {
-  string-set: chapter "はじめに";
-  font-size: 17pt;
-  margin-bottom: 4mm;
+h3 {
+  font-size: 12pt;
+  line-height: 1.5;
+  background: var(--light);
+  margin: 5mm 0 3mm;
+  padding: 2mm 2mm 2mm 3mm;
 }
-
-h1 + p, h1 + p + p {
-  font-size: 9pt;
-  text-align: right;
-  margin: 0;
+h3 span {
+  margin: -2mm 0 -2mm -3mm;
+  line-height: 11mm;
+  background: var(--navy);
+  color: white;
+  display: inline-block;
+  padding: 0 4mm;
+  margin-right: 3.5mm;
+  border-radius: 0 6mm 6mm 0;
 }
-
-h2, h3 {
-  margin: 1.35em 0 0.5em;
-  font-size: 13pt;
-}
-
 h4 {
-  margin: 1em 0 0.4em;
-  font-size: 10pt;
+  font-size: 12pt;
+  line-height: 1.5;
+  color: var(--accent);
+  margin: 3.5mm 0 2mm;
+  border-left: 2mm solid var(--accent);
+  padding-left: 2.6mm;
 }
-
-a {
-  color: #222;
-  text-underline-offset: 0.16em;
+h4:first-child {
+  margin-top: 0;
 }
-
-code {
-  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-  font-size: 0.9em;
+ul,
+ol {
+  padding-left: 1.55em;
+  margin: 0.65em 0;
 }
-
-pre {
-  margin: 1em 0;
-  padding-left: 1em;
-  line-height: 1.45;
-  white-space: pre-wrap;
-  tab-size: 4;
+li {
+  margin: 0.17em 0;
 }
-
-pre .token.comment {
-  color: #555;
-}
-
-pre .token.keyword {
+li::marker {
+  color: var(--accent);
   font-weight: bold;
 }
-
-table {
-  width: 100%;
-  margin: 1em 0;
-  border-collapse: collapse;
-  border-block: 0.75pt solid var(--ink);
-  font-size: 9pt;
-  line-height: 1.55;
-}
-
-th, td {
-  border-bottom: 0.5pt solid var(--rule);
-  padding: 0.4em 0.55em;
-  text-align: left;
-  vertical-align: top;
-}
-
-th {
-  font-family: var(--heading-font);
-  background: var(--paper-tint);
-}
-
-tr, figure {
+figure,
+blockquote,
+tr,
+.goal {
   break-inside: avoid;
 }
-
 figure {
-  margin: 1em 0;
+  margin: 4mm 0;
 }
-
-figcaption,
-p:has(+ img[id^="mermaid-"]) {
-  font-family: var(--heading-font);
-  font-size: 9pt;
-}
-
-p:has(+ img[id^="mermaid-"]) {
-  margin-bottom: 0;
-  break-after: avoid;
-}
-
 img {
-  max-width: 100%;
-  height: auto;
+  display: block;
+  width: 100%;
+}
+figcaption {
+  font-size: 8pt;
+  margin: 1.75mm 0 0;
+  line-height: 1.55;
+}
+figcaption b,
+strong .number,
+.label {
+  display: inline-block;
+  padding: 0 2mm;
+  color: white;
+  background: var(--accent);
+  margin-right: 2mm;
+  font: bold 8pt/5mm var(--sans);
+}
+.label {
+  background: var(--navy);
+  letter-spacing: 0.15em;
+  margin-bottom: 0;
+}
+.goal {
+  background: var(--light);
+  border-top: 1pt solid var(--accent);
+  padding: 3mm 4mm;
+  font-size: 9pt;
+  margin-top: 5mm;
+}
+.goal ul {
+  margin: 1.5mm 0 0;
+}
+blockquote {
+  background: #fff7dc;
+  border-left: 1.5mm solid #e8af32;
+  border-radius: 0 3mm 3mm 0;
+  padding: 3mm 4mm;
+  margin: 4mm 0;
+  font-size: 9.3pt;
+}
+blockquote p:first-child {
+  margin-top: 0;
+  font: bold 10.5pt var(--sans);
+}
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font: 9pt/1.55 var(--sans);
+  margin: 3mm 0;
+}
+th,
+td {
+  padding: 1.5mm 2mm;
+  text-align: left;
+  border-bottom: 0.5pt solid #93b7af;
+}
+th {
+  background: var(--light);
+  border-top: 1pt solid var(--accent);
+}
+.new {
+  break-before: page;
+}
+pre {
+  background: #eff3f5;
+  padding: 3mm;
+  font: 9pt/1.65 monospace;
 }
 
-img[id^="mermaid-"] {
+.ch-2 {
+  --accent: #275f99;
+  --light: #e8f2fc;
+}
+.ch-3 {
+  --accent: #427630;
+  --light: #ecf6df;
+}
+.ch-4 {
+  --accent: #674791;
+  --light: #f0ebfa;
+}
+.ch-5 {
+  --accent: #a24e10;
+  --light: #fff0df;
+}
+.ch-6 {
+  --accent: #ad4144;
+  --light: #ffe9e6;
+}
+.ch-7 {
+  --accent: #007484;
+  --light: #dff6f9;
+}
+.chapter h2::before {
+  content: "CHAPTER";
   display: block;
-  max-height: 155mm;
-  margin: 0.6em auto 0.9em;
+  position: absolute;
+  top: -6.25mm;
+  background: var(--navy);
+  letter-spacing: 0.12em;
+  font: bold 8pt/5mm var(--sans);
+  padding: 0 2mm;
+  color: white;
+}
+.chapter h2 {
+  position: relative;
+  margin-top: 6.25mm;
+}
+.ch-1 h2 {
+  font-size: 22pt;
+}
+.ch-1 h3 {
+  break-before: page;
+  margin: 0 0 5mm;
+}
+.ch-1 h3[id^="16-"] {
+  break-before: auto;
+  margin-top: 5mm;
+}
+.ch-1 h4.new {
+  margin-top: 0;
+}
+
+h1,
+body:not(.chapter) > .level2 > h2,
+#toc h2 {
+  font-size: 18pt;
+  border-top: 1.4mm solid var(--accent);
+  padding-top: 5mm;
+  margin: 0 0 6mm;
+}
+body > .level1 > h1 {
+  string-set: chapter "はじめに";
+}
+h1 + p,
+h1 + p + p {
+  font: 9pt/1.6 var(--sans);
+  margin: 0;
+}
+h2 {
+  font-size: 13pt;
+}
+pre {
+  white-space: pre-wrap;
+  tab-size: 4;
+  line-height: 1.43;
+  font-size: 8.5pt;
+  border-left: 2pt solid var(--accent);
+}
+code {
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-size: 0.91em;
+}
+pre code {
+  font-size: inherit;
+}
+a {
+  color: #15566a;
+  text-underline-offset: 0.17em;
+}
+img[id^="mermaid-"] {
+  width: auto;
+  max-width: 100%;
+  max-height: 130mm;
+  margin: 2mm auto;
   object-fit: contain;
   break-inside: avoid;
 }
-
+p:has(+ img),
+p:has(strong .number) {
+  font: 8.5pt/1.55 var(--sans);
+  break-after: avoid;
+  margin-bottom: 0;
+}
+li > p {
+  margin: 0;
+}
 body > h1 {
   display: none;
 }
@@ -196,4 +387,37 @@ nav[role="doc-toc"] ol {
 
 #toc a::after {
   content: leader(".") target-counter(attr(href url), page);
+}
+
+body:not(.chapter) {
+  page: reference;
+}
+@page reference {
+  @left-top {
+    content: none;
+  }
+  @right-top {
+    content: none;
+  }
+  @top-right {
+    content: none;
+  }
+}
+body:not(.chapter) > .level2 > h2 {
+  string-set: chapter content();
+}
+#目次 {
+  break-before: page;
+}
+#目次 + ul {
+  font: 10pt/1.5 var(--sans);
+  padding: 0;
+  list-style: none;
+}
+#目次 + ul li {
+  border-bottom: 0.5pt solid #93b7af;
+  padding: 3mm 3mm;
+}
+#目次 + ul li:nth-child(odd) {
+  background: var(--light);
 }
