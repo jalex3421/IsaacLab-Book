@@ -28,6 +28,8 @@
     content: string(chapterNo, first);
     margin-top: 24mm;
     height: 9mm;
+    line-height: 9mm;
+    vertical-align: middle;
     width: 9mm;
     background: #187969;
     color: white;
@@ -44,6 +46,8 @@
     content: string(chapterNo, first);
     margin-top: 24mm;
     height: 9mm;
+    line-height: 9mm;
+    vertical-align: middle;
     width: 9mm;
     background: #187969;
     color: white;
@@ -439,3 +443,31 @@ body:not(.chapter) > .level2 > h2 {
 .ch-2 .route span { flex: 1; text-align: center; background: var(--light); }
 .ch-2 .route .here { background: var(--accent); color: white; }
 .ch-2 .qr { float: right; width: 26mm; margin-left: 3mm; }
+
+.ch-1 .contains-task-list { list-style: none; padding-left: 0; }
+.ch-1 .task-list-item input { display:none; }
+.ch-1 .task-list-item p::before {
+  content: ""; display: inline-block; width: 3.2mm; height: 3.2mm;
+  border: 1pt solid #187969; margin-right: 2mm; vertical-align: -0.35mm;
+}
+
+.ch-1 .robot-photos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3mm;
+  text-align: center;
+  font: 7.6pt/1.55 var(--sans);
+}
+.ch-1 .robot-photos div { background: #f1f6f5; padding-bottom: 1mm; }
+.ch-1 .robot-photos img {
+  height: 35mm;
+  object-fit: contain;
+  background: white;
+  margin: 0 auto 1mm;
+}
+.ch-1 .robot-photos strong { font-size: 8.2pt; }
+.ch-2 figure.sim-axis { display: flex; align-items: center; gap: 3mm; }
+.ch-2 .sim-axis img { width: 51%; }
+.ch-2 .sim-axis figcaption { flex: 1; margin: 0; }
+.ch-2 .axis-zoom { float: right; width: 15mm; height: 15mm; overflow: hidden; margin: 0 0 1mm 1mm; position: relative; }
+.ch-2 .axis-zoom img { position: absolute; width: 114mm; max-width: none; bottom: 0; left: 0; }
