@@ -6,6 +6,10 @@
 
 Pythonを少し触った人のためのシミュレーション入門の初稿です。原稿は章ごとのMarkdownファイルで管理しています。
 
+## 共同執筆する方へ
+
+[執筆・図版ガイド](docs/writing-guide.md) に、第1章・第2章の作例、原稿とCSSのひな形、PDFの確認手順をまとめています。[３コマのSVGひな形](docs/templates/three-panel.svg) は複製して使えます。Codexと作業するときの共通方針は [AGENTS.md](AGENTS.md) にあります。
+
 ## 目次
 
 - [はじめにと本書の読み方](chapters/00-preface.md)
