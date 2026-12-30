@@ -17,6 +17,7 @@ Pythonの基礎を知っている人向けに、シミュレーションでロ�
 - [第8章 まとめと今後の展望](chapters/chapter-08.md)（ale&naka）
 - [付録 次に読む公式リソース](chapters/appendix-01.md)
 - [付録 図版制作と実行確認の記録](chapters/appendix-02.md)
+- [著者紹介](chapters/authors.md)
 
 ## PDFの自動ビルド
 

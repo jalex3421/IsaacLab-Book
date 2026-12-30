@@ -82,6 +82,7 @@ export default defineConfig({
     "chapters/chapter-08.md",
     "chapters/appendix-01.md",
     "chapters/appendix-02.md",
+    { path: "chapters/authors.md", title: "著者紹介" },
   ],
   output: "dist/isaaclab-book.pdf",
 });

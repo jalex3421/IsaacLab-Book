@@ -22,7 +22,7 @@ try {
   for (const [from, to] of [['preface.md', '00-preface.md'], ['end.md', 'end.md'], ['credits.md', 'credits.md']]) {
     copyFileSync(join(edition, from), join(work, 'chapters', to));
   }
-  for (const name of ['chapter-01.md','chapter-02.md','chapter-03.md','appendix-01.md']) {
+  for (const name of ['chapter-01.md','chapter-02.md','chapter-03.md','appendix-01.md','authors.md']) {
     let source = readFileSync(join(root, 'chapters', name), 'utf8');
     // Edition-specific references: never alter the shared manuscript.
     if (name === 'chapter-01.md') source = source
@@ -45,6 +45,7 @@ export default {
     'chapters/end.md',
     'chapters/appendix-01.md',
     'chapters/credits.md',
+    {path:'chapters/authors.md', title:'著者紹介'},
   ],
   output: 'body.pdf',
 };`);
