@@ -43,7 +43,6 @@ export default defineConfig({
   language: "ja",
   size: "A5",
   theme: "./book.css",
-  cover: "assets/cover.jpg",
   toc: { title: "目次" },
   documentProcessor: (options, metadata) =>
     VFM(options, metadata)
