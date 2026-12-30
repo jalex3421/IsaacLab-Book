@@ -2,7 +2,7 @@
 
 Pythonの基礎を知っている人向けに、シミュレーションでロボットに歩き方を学ばせ、実機で試すまでを紹介する入門書です。
 
-[全章PDFを読む](docs/isaaclab-book.pdf) ｜ [執筆・図版ガイド](docs/writing-guide.md) ｜ [AGENTS.md](AGENTS.md)
+[基礎編PDFを読む（第1〜3章）](docs/isaaclab-book-basic.pdf) ｜ [全章PDFを読む](docs/isaaclab-book.pdf) ｜ [執筆・図版ガイド](docs/writing-guide.md) ｜ [AGENTS.md](AGENTS.md)
 
 ## 目次
 
