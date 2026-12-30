@@ -471,3 +471,23 @@ body:not(.chapter) > .level2 > h2 {
 .ch-2 .sim-axis figcaption { flex: 1; margin: 0; }
 .ch-2 .axis-zoom { float: right; width: 15mm; height: 15mm; overflow: hidden; margin: 0 0 1mm 1mm; position: relative; }
 .ch-2 .axis-zoom img { position: absolute; width: 114mm; max-width: none; bottom: 0; left: 0; }
+
+.ch-3 h3 {
+  break-before: page;
+  margin: 0 0 4mm;
+  font-size: 13pt;
+}
+.ch-3 h4.new { margin-top: 0; }
+.ch-3 pre { font-size: 8.5pt; line-height: 1.5; }
+.ch-3 .existing-illustration img {
+  max-height: 88mm;
+  object-fit: contain;
+}
+.ch-3 .contains-task-list {
+  list-style: none;
+  padding-left: 0;
+}
+.ch-3 .task-list-item {
+  break-inside: avoid;
+  margin-bottom: 2mm;
+}

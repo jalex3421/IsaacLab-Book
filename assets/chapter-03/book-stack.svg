@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 157">
+  <rect width="162" height="105" rx="12" fill="#e8f2fc"/>
+  <rect x="186" width="162" height="105" rx="12" fill="#e6f6f2"/>
+  <rect x="372" width="162" height="105" rx="12" fill="#fff2cc"/>
+  <rect x="558" width="162" height="105" rx="12" fill="#e8f2fc"/>
+  <path d="M166 51h15m-6-5 6 5-6 5m177-5h15m-6-5 6 5-6 5m177-5h15m-6-5 6 5-6 5" fill="none" stroke="#218677" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" text-anchor="middle" fill="#192f41">
+    <g font-size="22" font-weight="bold">
+      <text x="81" y="34">学習ライブラリ</text>
+      <text x="267" y="34">Isaac Lab</text>
+      <text x="453" y="34">Isaac Sim</text>
+      <text x="639" y="34">GPU</text>
+    </g>
+    <g font-size="20">
+      <text x="81" y="64">RL Games,</text>
+      <text x="81" y="89">rsl_rl など</text>
+      <text x="267" y="64">タスク定義</text>
+      <text x="267" y="89">環境管理</text>
+      <text x="453" y="64">物理・センサー</text>
+      <text x="453" y="89">USD描画</text>
+      <text x="639" y="76">CUDA並列計算</text>
+      <text x="360" y="141">注：Isaac Lab 3.0系列には別の物理・描画構成（Kit-less等）も存在</text>
+    </g>
+  </g>
+</svg>

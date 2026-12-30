@@ -1,5 +1,11 @@
 ## 第3章 NVIDIA Isaac Labとは
 
+**ロボットを歩かせるとき、動きを再現する仕組みと、歩き方を学ばせる仕組みはどうつながるのでしょうか？**
+
+<figure><img src="../assets/chapter-03/opening.svg" alt="Isaac Simがロボットと環境を再現し、Isaac Labがその環境を使う学習の条件と手順を整理する模式図"></figure>
+
+<div class="goal"><strong>この章の目的</strong><ul><li>Isaac SimとIsaac Labの役割を説明する。</li><li>物理計算・センサー画像の生成・画面表示を区別する。</li><li>シーンの構造と処理の流れを図で追う。</li></ul></div>
+
 ### 3.1 Isaac SimとIsaac Labの役割
 
 #### 3.1.1 Isaac　Labの役割
@@ -45,31 +51,11 @@ Isaac Labは、NVIDIA Isaac Simをベースに構築された、ロボット学�
 
 
 
-**図3-1 本書で使う構成（概念図）**
-
-```mermaid
-flowchart TB
-    L["学習ライブラリ<br/>(RL Games, rsl_rl, etc.)"]
-    T["Isaac Lab<br/>(タスク定義・環境管理)"]
-    S["Isaac Sim<br/>(物理・センサー・USD描画)"]
-    G["GPU<br/>(CUDA並列計算)"]
-    N["注: Isaac Lab 3.0系列には<br/>別の物理・描画構成(Kit-less等)も存在"]
-
-    L --> T
-    T --> S
-    S --> G
-    N -.- T
-
-    style L fill:#e1f5fe,stroke:#0288d1,stroke-width:1px
-    style T fill:#e8f5e9,stroke:#388e3c,stroke-width:1.5px
-    style S fill:#fff3e0,stroke:#f57c00,stroke-width:1px
-    style G fill:#f3e5f5,stroke:#7b1fa2,stroke-width:1px
-    style N fill:#f5f5f5,stroke:#9e9e9e,stroke-width:1px,stroke-dasharray: 5 5
-```
+<figure><img src="../assets/chapter-03/book-stack.svg" alt="学習ライブラリから、Isaac Labのタスク定義と環境管理、Isaac Simの物理・センサー・USD描画、GPUのCUDA並列計算へつながる構成。Isaac Lab 3.0系列にはKit-lessなど別の物理・描画構成もあります。"><figcaption><b>図3-1</b>本書で使う構成（概念図）</figcaption></figure>
 
 本書の画面付き手順はIsaac Simを使う構成を対象とする。
 
-![Isaac SimとIsaac Labの関係性](../assets/chapter-03/Isaac-Sim-Isaac-Lab関係性.jpeg)
+<figure class="existing-illustration"><img src="../assets/chapter-03/Isaac-Sim-Isaac-Lab関係性.jpeg" alt="Isaac SimとIsaac Labの関係性"></figure>
 
 ### 3.2 バックエンドという言葉と役割の分離
 
@@ -85,11 +71,11 @@ Isaac Lab 3.0では、このバックエンドがさらに進化し、実行目�
 
 Isaac Lab 3.0では、物理計算（PhysXやNewtonなど）と、描画・画面表示の仕組みが分かれており、目的に合わせて自由に組み合わせられます。たとえば、まずは速さ重視で学習を進めたいときはIsaac Simを使わない軽量な構成（Kit-less）を選び、見た目の確認やリアルな映像が必要なときは描画や表示の仕組みを組み合わせる、といった使い分けがしやすくなっています。
 
----
-
-#### シミュレーションの3つの役割
+<h4 class="new">シミュレーションの3つの役割</h4>
 
 Isaac Labを使う上での大きなコツは、シミュレーション処理を以下の**3つの役割**に分けて理解することです。
+
+<figure><img src="../assets/chapter-03/simulation-roles.svg" alt="物体の動きを計算する物理計算エンジン、センサー用画像を作るレンダラー、人が確認する画面を出すビジュアライザーを横並びにした模式図"><figcaption><b>図3-2</b>画面を閉じても、カメラ画像を使う学習ではレンダラーが働きます（概念図）。</figcaption></figure>
 
 * **① 物理計算エンジン**
   * ロボットや物体の動き、重力、衝突判定、関節のトルクなどを計算する役割です（例: PhysX や Newton など）。
@@ -102,8 +88,6 @@ Isaac Labを使う上での大きなコツは、シミュレーション処理�
 
 これら3つは独立した機能です。例えば、人間が見るための画面表示（ビジュアライザー）をオフ（Headlessモード）にしても、ロボットがカメラ画像をもとに学習を行う場合は、内部でレンダラーが動作し続けています。
 
----
-
 #### コマンドライン引数での指定例
 
 Isaac Labのタスクを実行する際、コマンドラインからバックエンドや表示モードを指定することがあります。
@@ -113,7 +97,7 @@ Isaac Labのタスクを実行する際、コマンドラインからバック�
 python train.py --task Isaac-Cartpole-v0 physics=isaacsim_physx --viz kit
 ```
 
-![バックエンドについて](../assets/chapter-03/backend-example-image.jpeg)
+<figure class="existing-illustration"><img src="../assets/chapter-03/backend-example-image.jpeg" alt="バックエンドについて"></figure>
 
 ### 3.3 USDで場面を記述する
 
@@ -138,7 +122,7 @@ USDは複数人でスムーズにやり取りするために作られた仕組�
 
 これは説明用の階層です。実際のロボットの名前や構造はアセットごとに異なります。
 
-**図3-2 Primのパスと3Dの対応（概念図）**
+**図3-3 Primのパスと3Dの対応（概念図）**
 
 ```mermaid
 flowchart TB
@@ -170,7 +154,7 @@ Isaac Simでは、**OmniGraph** を使って処理をノードで視覚的に組
 
 実際のシミュレーションや学習では、こうした処理の流れが次のようなステップの繰り返し（ループ）として実行されます。
 
-**図3-3 シミュレーションの実行順序（概念図）**
+**図3-4 シミュレーションの実行順序（概念図）**
 
 ```mermaid
 flowchart LR
@@ -180,7 +164,7 @@ flowchart LR
 
 以下は、OmniGraphのUIの架空の例です。
 
-![架空のオムニグラフの視覚化例](../assets/chapter-03/omni-graph-fictional-example.jpeg)
+<figure class="existing-illustration"><img src="../assets/chapter-03/omni-graph-fictional-example.jpeg" alt="架空のオムニグラフの視覚化例"></figure>
 
 
 ### 3.5 Manager-based環境 と Direct環境
@@ -202,7 +186,7 @@ Isaac Labで強化学習タスクを構築する際、主に **Manager-based** �
 
 どちらかが、すべての初心者にとって簡単というわけではありません。最初は読んでいるサンプルと同じ方式を使い、途中で方式を変えずに一つの流れを理解しましょう。
 
-**図3-4 タスクのコードの分け方（概念図）**
+**図3-5 タスクのコードの分け方（概念図）**
 
 ```mermaid
 flowchart LR
