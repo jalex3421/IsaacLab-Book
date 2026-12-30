@@ -21,10 +21,14 @@ Pythonの基礎を知っている人向けに、シミュレーションでロ�
 
 ## ブランチ運用
 
-```mermaid
-flowchart LR
-    feature["feature/*｜執筆・編集"] -->|PRでレビュー| main["main｜原稿を統合・組版確認"]
-    main -->|Zenn公開時に反映| release["release｜Zennの公開元"]
+```
+feature/*  執筆・編集
+    │ PRでレビュー
+    ▼
+main       原稿を統合・組版確認
+    │ Zenn公開時に反映
+    ▼
+release    Zennの公開元
 ```
 
 GitHub ReleasesでPDFのみを配布するときは、配布する版の `main` にタグを付け、PDFを添付します。
