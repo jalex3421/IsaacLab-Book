@@ -1,0 +1,79 @@
+name: Build book PDFs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'chapters/**'
+      - 'assets/**'
+      - 'editions/**'
+      - 'scripts/**'
+      - 'book.css'
+      - 'vivliostyle.config.js'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/build-pdf.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'chapters/**'
+      - 'assets/**'
+      - 'editions/**'
+      - 'scripts/**'
+      - 'book.css'
+      - 'vivliostyle.config.js'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/build-pdf.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: book-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Japanese fonts and PDF tooling
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          python -m pip install pymupdf==1.26.6
+      - name: Install Node dependencies and Chromium
+        run: |
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Build full edition
+        run: npm run build -- --executable-browser "$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+      - name: Build basic edition
+        run: node scripts/build-basic.mjs
+      - name: Validate PDFs
+        run: |
+          python - <<'PY'
+          import pymupdf
+          for name in ("isaaclab-book.pdf", "isaaclab-book-basic.pdf"):
+              with pymupdf.open("dist/" + name) as doc:
+                  assert len(doc) >= 2 and not doc.is_encrypted
+                  print(name, len(doc), "pages")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: book-pdfs
+          path: |
+            dist/isaaclab-book.pdf
+            dist/isaaclab-book-basic.pdf
+          if-no-files-found: error
+          retention-days: 14

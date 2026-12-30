@@ -17,3 +17,19 @@ Pythonの基礎を知っている人向けに、シミュレーションでロ�
 - [第8章 まとめと今後の展望](chapters/chapter-08.md)（ale&naka）
 - [付録 次に読む公式リソース](chapters/appendix-01.md)
 - [付録 図版制作と実行確認の記録](chapters/appendix-02.md)
+
+## PDFの自動ビルド
+
+GitHub Actions の **Build book PDFs** が、main の原稿・図版の更新と PR で全章版・基礎編をビルドします。最新のビルド済み PDF は Actions の `book-pdfs` アーティファクトで確認できます（14日間保持）。Actions 画面から手動実行も可能です。ワークフローは読み取り権限で、`docs/` への自動コミットは行いません。
+
+ローカルでは Node.js 24、Python 3.12、日本語フォント（Noto CJK）を用意し、次を実行します。
+
+```sh
+npm ci
+npx playwright install chromium
+python3 -m pip install pymupdf==1.26.6
+npm run build -- --executable-browser "$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+node scripts/build-basic.mjs
+```
+
+基礎編の前付け・結び・図版出典は `editions/basic/`、第1〜3章の本文は共通原稿 `chapters/` から組版します。表紙・裏表紙は `assets/covers/` の基礎編用画像を使用します。
