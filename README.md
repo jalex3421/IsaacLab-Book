@@ -19,6 +19,13 @@ Pythonの基礎を知っている人向けに、シミュレーションでロ�
 - [付録 図版制作と実行確認の記録](chapters/appendix-02.md)
 - [著者紹介](chapters/authors.md)
 
+## ブランチ運用
+
+- `feature/*` で節や図版を編集し、`main` 宛てのPRで共著者とレビューします。
+- `main` にレビュー済みの原稿を集め、章をまたぐ修正やPDFの組版を確認します。
+- Zennで初めて公開するタイミングで、公開する版の `main` から `release` を作り、Zennの公開元に指定します。以降は公開の準備ができた時点で `main` の変更を `release` に反映します。
+- PDFのみをGitHub Releasesで配布する場合は、配布する版の `main` のコミットにタグを付け、対応するPDFを添付します。
+
 ## PDFの自動ビルド
 
 GitHub Actions の **Build book PDFs** が、main の原稿・図版の更新と PR で全章版・基礎編をビルドします。最新のビルド済み PDF は Actions の `book-pdfs` アーティファクトで確認できます（14日間保持）。Actions 画面から手動実行も可能です。main のビルド成功時は `docs/` の全章版・基礎編PDFだけを自動コミット・Pushします。PR では読み取り権限のみでビルドし、成果物を保存します。
