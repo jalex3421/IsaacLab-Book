@@ -40,6 +40,8 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
@@ -77,3 +79,37 @@ jobs:
             dist/isaaclab-book-basic.pdf
           if-no-files-found: error
           retention-days: 14
+
+  update-docs:
+    needs: build
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: book-pdfs
+          path: generated
+      - name: Commit updated PDFs
+        run: |
+          git fetch origin main
+          if [ "$(git rev-parse origin/main)" != "${GITHUB_SHA}" ]; then
+            echo "main has moved; the newer run will publish PDFs."
+            exit 0
+          fi
+          cp generated/isaaclab-book.pdf docs/isaaclab-book.pdf
+          cp generated/isaaclab-book-basic.pdf docs/isaaclab-book-basic.pdf
+          git add docs/isaaclab-book.pdf docs/isaaclab-book-basic.pdf
+          if git diff --cached --quiet; then
+            echo "PDFs already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: rebuild book PDFs"
+          git push origin HEAD:main

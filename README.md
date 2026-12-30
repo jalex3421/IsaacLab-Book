@@ -20,7 +20,7 @@ Pythonの基礎を知っている人向けに、シミュレーションでロ�
 
 ## PDFの自動ビルド
 
-GitHub Actions の **Build book PDFs** が、main の原稿・図版の更新と PR で全章版・基礎編をビルドします。最新のビルド済み PDF は Actions の `book-pdfs` アーティファクトで確認できます（14日間保持）。Actions 画面から手動実行も可能です。ワークフローは読み取り権限で、`docs/` への自動コミットは行いません。
+GitHub Actions の **Build book PDFs** が、main の原稿・図版の更新と PR で全章版・基礎編をビルドします。最新のビルド済み PDF は Actions の `book-pdfs` アーティファクトで確認できます（14日間保持）。Actions 画面から手動実行も可能です。main のビルド成功時は `docs/` の全章版・基礎編PDFだけを自動コミット・Pushします。PR では読み取り権限のみでビルドし、成果物を保存します。
 
 ローカルでは Node.js 24、Python 3.12、日本語フォント（Noto CJK）を用意し、次を実行します。
 
