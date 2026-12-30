@@ -471,3 +471,22 @@ body:not(.chapter) > .level2 > h2 {
 .ch-2 .sim-axis figcaption { flex: 1; margin: 0; }
 .ch-2 .axis-zoom { float: right; width: 15mm; height: 15mm; overflow: hidden; margin: 0 0 1mm 1mm; position: relative; }
 .ch-2 .axis-zoom img { position: absolute; width: 114mm; max-width: none; bottom: 0; left: 0; }
+
+/* 著者紹介：写真の縦横比を維持し、本文と並べる。 */
+.author-profile {
+  display: grid;
+  grid-template-columns: 33mm minmax(0, 1fr);
+  gap: 4mm;
+  align-items: start;
+  break-inside: avoid;
+  margin: 3mm 0 7mm;
+}
+.author-profile > img {
+  width: 33mm;
+  height: auto;
+  max-height: 43mm;
+  object-fit: contain;
+  object-position: top center;
+}
+.author-profile p:first-child { margin-top: 0; }
+.author-profile p:last-child { margin-bottom: 0; }
