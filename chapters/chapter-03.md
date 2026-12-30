@@ -69,6 +69,8 @@ flowchart TB
 
 本書の画面付き手順はIsaac Simを使う構成を対象とする。
 
+![Isaac SimとIsaac Labの関係性](../assets/chapter-03/Isaac-Sim-Isaac-Lab関係性.jpeg)
+
 ### 3.2 バックエンドという言葉と役割の分離
 
 「バックエンド」という言葉は、少し難しく感じるかもしれません。
@@ -110,6 +112,8 @@ Isaac Labのタスクを実行する際、コマンドラインからバック�
 # コマンド実行のイメージ
 python train.py --task Isaac-Cartpole-v0 physics=isaacsim_physx --viz kit
 ```
+
+![バックエンドについて](../assets/chapter-03/backend-example-image.jpeg)
 
 ### 3.3 USDで場面を記述する
 
@@ -172,8 +176,12 @@ Isaac Simでは、**OmniGraph** を使って処理をノードで視覚的に組
 flowchart LR
  A["指令を書き込む"] --> B["物理を1ステップ進める"] --> C["状態と観測を更新"] --> D["結果を確認"] --> A
 ```
+これは実行順序の説明図であります。
 
-これは実行順序の説明図であり、OmniGraphの実画面ではない。
+以下は、OmniGraphのUIの架空の例です。
+
+![架空のオムニグラフの視覚化例](../assets/chapter-03/omni-graph-fictional-example.jpeg)
+
 
 ### 3.5 Manager-based環境 と Direct環境
 
