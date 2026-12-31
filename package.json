@@ -7,7 +7,7 @@
   },
   "scripts": {
     "preview": "vivliostyle preview",
-    "build": "vivliostyle build"
+    "build": "node scripts/build-basic.mjs"
   },
   "devDependencies": {
     "@vivliostyle/cli": "11.6.1",

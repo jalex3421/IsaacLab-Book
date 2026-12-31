@@ -2,22 +2,26 @@
 
 Pythonの基礎を知っている人向けに、シミュレーションでロボットに歩き方を学ばせ、実機で試すまでを紹介する入門書です。
 
-![『NVIDIA Isaac Labではじめるロボット学習』の表紙](assets/cover.jpg)
+![『NVIDIA Isaac Labではじめるロボット学習』基礎編の表紙](assets/covers/basic-front.jpg)
 
 ## 目次
 
-- [はじめにと本書の読み方](chapters/00-preface.md)
+- [はじめにと本書の読み方](editions/basic/preface.md)
 - [第1章 本書の目的](chapters/chapter-01.md)（naka）
 - [第2章 知っておくべき基礎知識](chapters/chapter-02.md)（naka）
 - [第3章 NVIDIA Isaac Labとは](chapters/chapter-03.md)（ale）
-- [第4章 環境構築](chapters/chapter-04.md)（naka）
-- [第5章 ロボットと環境の設定方法](chapters/chapter-05.md)
-- [第6章 ハンズオン実践1 Bittle](chapters/chapter-06.md)（naka）
-- [第7章 ハンズオン実践2 TurtleBot3](chapters/chapter-07.md)（ale）
-- [第8章 まとめと今後の展望](chapters/chapter-08.md)（ale&naka）
+- [おわりに](editions/basic/end.md)
 - [付録 次に読む公式リソース](chapters/appendix-01.md)
-- [付録 図版制作と実行確認の記録](chapters/appendix-02.md)
+- [図版の出典と利用条件](editions/basic/credits.md)
 - [著者紹介](chapters/authors.md)
+
+## 下書き（ビルド対象外）
+
+- [第4章 環境構築](Draft/chapter-04.md)（naka）
+- [第5章 ロボットと環境の設定方法](Draft/chapter-05.md)
+- [第6章 ハンズオン実践1 Bittle](Draft/chapter-06.md)（naka）
+- [第7章 ハンズオン実践2 TurtleBot3](Draft/chapter-07.md)（ale）
+- [第8章 まとめと今後の展望](Draft/chapter-08.md)（ale&naka）
 
 ## ブランチ運用
 
@@ -42,13 +46,13 @@ Node.js 24、Python 3.12、日本語フォント（Noto CJK）を用意し、リ
 ```sh
 npm ci
 npx playwright install chromium
-python3 -m pip install pymupdf==1.26.6
-npm run build -- --executable-browser "$(node -e 'console.log(require("playwright").chromium.executablePath())')"
-node scripts/build-basic.mjs
+python3 -m venv .venv
+.venv/bin/python3 -m pip install pymupdf==1.26.6
+npm run build
 ```
 
-全章版は `dist/isaaclab-book.pdf`、基礎編は `dist/isaaclab-book-basic.pdf` に出力されます。
+以降は `npm run build` で基礎編（第1〜3章、前書き・付録・著者紹介・表紙を含む）を `dist/isaaclab-book-basic.pdf` に出力します。`npm run preview` でも同じ原稿を使います。裏表紙はPDF出力時に追加します。
 
 ### GitHub Actions
 
-**Build book PDFs** は、原稿などの変更が `main` に入ったときや `main` 宛てのPRで実行されます。両方のPDFは実行結果の `book-pdfs` アーティファクトに14日間保存されます。`main` でのビルドが成功すると、`docs/isaaclab-book.pdf` と `docs/isaaclab-book-basic.pdf` も更新されます。
+基礎編だけをビルドし、`book-pdfs` アーティファクトに14日間保存します。`main` でのビルド成功時は [基礎編PDF](docs/isaaclab-book-basic.pdf) を更新します。`Draft/` だけの変更では実行しません。
