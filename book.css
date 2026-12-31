@@ -559,19 +559,31 @@ body:not(.chapter) > .level2 > h2 {
 .stair-photos { margin: 2mm 0; }
 .stair-photos > div { display: grid; grid-template-columns: 1fr 1fr; gap: 2mm; }
 
-/* 巻末の出典は紙でもURLをたどれるようにする。 */
-.credit-row, .credit-license {
-  font-size: 9pt;
-  line-height: 1.45;
-  margin: 0 0 1.7mm;
-  break-inside: avoid;
-}
-.credit-license { margin-bottom: 0; }
-.credit-url {
-  font: 6.8pt/1.4 var(--sans);
-  overflow-wrap: anywhere;
+/* 巻末の図版クレジット */
+.sources { font-size: 7.7pt; line-height: 1.22; }
+.sources a {
+  font: 6.5pt/1.2 var(--sans);
   text-decoration: none;
+  color: #385762;
+  overflow-wrap: anywhere;
 }
+.credit-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: .55pt solid #71998f;
+  padding-bottom: .7mm;
+  margin: 2mm 0 1mm;
+  font: 7pt/1.35 var(--sans);
+}
+.credit-head b { color: #14695d; font-size: 9pt; }
+.credit-line { display: grid; grid-template-columns: 25mm 1fr; }
+.credit-line b { font-size: 7pt; font-variant-numeric: tabular-nums; }
+.sources .work { display: flex; justify-content: space-between; margin-top: .9mm; font-size: 7.6pt; }
+.sources .work span { font-size: 7.1pt; }
+.credit-line b span { display: inline-block; width: 9mm; }
+.sources .terms { margin-top: 1.5mm; }
+.sources .notice { font-size: 7pt; margin-top: .8mm; }
 
 .ch-2 .notebook-link {
   margin: 2mm 0;

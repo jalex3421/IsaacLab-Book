@@ -1,53 +1,34 @@
 ## 図版の出典と利用条件
 
-**図1-2　４種類のロボット（Wikimedia Commons）**
-
-縮小したJPEG画像には原写真と同じライセンスを適用しています。
-
-<p class="credit-row">Spot　／　Jonte　／　CC BY-SA 4.0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg">https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg</a></p>
-
-<p class="credit-row">NAO　／　Jiuguang Wang　／　CC BY-SA 3.0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Nao_humanoid_robot.jpg">https://commons.wikimedia.org/wiki/File:Nao_humanoid_robot.jpg</a></p>
-
-<p class="credit-row">KUKA　／　Mixabest　／　CC BY-SA 3.0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg</a></p>
-
-<p class="credit-row">TurtleBot3 Burger　／　Kuscu0　／　CC BY-SA 4.0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:TurtleBot3_Burger.jpg">https://commons.wikimedia.org/wiki/File:TurtleBot3_Burger.jpg</a></p>
-
-**写真2-1・2-2　犬と猫（Wikimedia Commons）**
-
-写真は一部をトリミングしています。
-
-<p class="credit-row">写真2-1 左　柴犬　／　Yozakura　／　Public Domain<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Shiba_Inu.jpg">https://commons.wikimedia.org/wiki/File:Shiba_Inu.jpg</a></p>
-
-<p class="credit-row">写真2-1 右　猫　／　IMelkorDelta　／　CC0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Focused_cat.jpg">https://commons.wikimedia.org/wiki/File:Focused_cat.jpg</a></p>
-
-<p class="credit-row">写真2-2 左　猫　／　Miscellaneous contributor　／　CC0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg">https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg</a></p>
-
-<p class="credit-row">写真2-2 右　柴犬　／　CC0<br><a class="credit-url" href="https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg">https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg</a></p>
-
-**ライセンス**
-
-<div class="credit-license">CC BY-SA 3.0　<a class="credit-url" href="https://creativecommons.org/licenses/by-sa/3.0/">https://creativecommons.org/licenses/by-sa/3.0/</a></div>
-
-<div class="credit-license">CC BY-SA 4.0　<a class="credit-url" href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a></div>
-
-<div class="credit-license">CC0 1.0　<a class="credit-url" href="https://creativecommons.org/publicdomain/zero/1.0/">https://creativecommons.org/publicdomain/zero/1.0/</a></div>
-
-<h4 class="new">四足ロボットの写真と参考画面</h4>
-
-**四足ロボットの試験と姿勢（DVIDS・Public Domain）**
-
-<p class="credit-row">Robot Dog Reports for Duty<br>Airman 1st Class Yuki Klein, 142nd Wing ／ DVIDS<br>写真1-1　<a class="credit-url" href="https://www.dvidshub.net/image/7145328">https://www.dvidshub.net/image/7145328</a><br>写真1-2　<a class="credit-url" href="https://www.dvidshub.net/image/7145327">https://www.dvidshub.net/image/7145327</a><br>写真2-3　<a class="credit-url" href="https://www.dvidshub.net/image/7145326">https://www.dvidshub.net/image/7145326</a></p>
-
-<p class="credit-row">Tyndall brings in the big dogs<br>Airman Anabel Del Valle, 325th Fighter Wing ／ DVIDS<br>写真2-4　<a class="credit-url" href="https://www.dvidshub.net/image/6570934">https://www.dvidshub.net/image/6570934</a></p>
-
-<p class="credit-row">49th SFS unveils newest robotic companions<br>Airman 1st Class Isaiah Pedrazzini, 49th Wing ／ DVIDS<br>写真1-3　<a class="credit-url" href="https://www.dvidshub.net/image/7772889">https://www.dvidshub.net/image/7772889</a><br>写真2-5　<a class="credit-url" href="https://www.dvidshub.net/image/7772885">https://www.dvidshub.net/image/7772885</a></p>
-
-<p class="credit-row">CHAPPIE: An Innovative Advancement in CBRN Defense<br>Tech. Sgt. Jordan Thompson, Space Base Delta 2 ／ DVIDS<br>写真3-1 左　<a class="credit-url" href="https://www.dvidshub.net/image/8736412">https://www.dvidshub.net/image/8736412</a><br>写真3-1 右　<a class="credit-url" href="https://www.dvidshub.net/image/8736413">https://www.dvidshub.net/image/8736413</a></p>
-
-<p class="credit-row">DVIDSの利用条件<br><a class="credit-url" href="https://www.dvidshub.net/about/copyright">https://www.dvidshub.net/about/copyright</a></p>
-
-The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.
-
-**図2-30　Isaac Simの画面**
-
-<p class="credit-row">Isaac Lab v3.0.0-EA「Importing a New Asset」より。画面左下の座標軸を拡大して併記しました。<br><a class="credit-url" href="https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-EA/docs/source/how-to/import_new_asset.rst">https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-EA/docs/source/how-to/import_new_asset.rst</a></p>
+<div class="sources">
+<div class="credit-head"><b>Wikimedia Commons</b><span>図1-2 は縮小・原ライセンス適用、犬と猫はトリミング</span></div>
+<div class="credit-line"><b><span>p. 6</span>図1-2</b><div>Spot　／　Jonte　CC BY-SA 4.0<br><a href="https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg">https://commons.wikimedia.org/wiki/File:Spot_by_Boston_Dynamics.jpg</a></div></div>
+<div class="credit-line"><b></b><div>NAO　／　Jiuguang Wang　CC BY-SA 3.0<br><a href="https://commons.wikimedia.org/wiki/File:Nao_humanoid_robot.jpg">https://commons.wikimedia.org/wiki/File:Nao_humanoid_robot.jpg</a></div></div>
+<div class="credit-line"><b></b><div>KUKA　／　Mixabest　CC BY-SA 3.0<br><a href="https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg">https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg</a></div></div>
+<div class="credit-line"><b></b><div>TurtleBot3 Burger　／　Kuscu0　CC BY-SA 4.0<br><a href="https://commons.wikimedia.org/wiki/File:TurtleBot3_Burger.jpg">https://commons.wikimedia.org/wiki/File:TurtleBot3_Burger.jpg</a></div></div>
+<div class="credit-line"><b><span>p. 20</span>写真2-1</b><div>左　柴犬　／　Yozakura　Public Domain<br><a href="https://commons.wikimedia.org/wiki/File:Shiba_Inu.jpg">https://commons.wikimedia.org/wiki/File:Shiba_Inu.jpg</a></div></div>
+<div class="credit-line"><b></b><div>右　猫　／　IMelkorDelta　CC0<br><a href="https://commons.wikimedia.org/wiki/File:Focused_cat.jpg">https://commons.wikimedia.org/wiki/File:Focused_cat.jpg</a></div></div>
+<div class="credit-line"><b><span>p. 20</span>写真2-2</b><div>左　猫　／　Miscellaneous contributor　CC0<br><a href="https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg">https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg</a></div></div>
+<div class="credit-line"><b></b><div>右　柴犬　／　CC0<br><a href="https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg">https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg</a></div></div>
+<div class="credit-line terms"><b>CC BY-SA 3.0</b><div><a href="https://creativecommons.org/licenses/by-sa/3.0/">https://creativecommons.org/licenses/by-sa/3.0/</a></div></div>
+<div class="credit-line"><b>CC BY-SA 4.0</b><div><a href="https://creativecommons.org/licenses/by-sa/4.0/">https://creativecommons.org/licenses/by-sa/4.0/</a></div></div>
+<div class="credit-line"><b>CC0 1.0</b><div><a href="https://creativecommons.org/publicdomain/zero/1.0/">https://creativecommons.org/publicdomain/zero/1.0/</a></div></div>
+<div class="credit-head"><b>DVIDS</b><span>四足ロボットの実機写真　／　Public Domain</span></div>
+<div class="work">Robot Dog Reports for Duty<span>Yuki Klein, 142nd Wing</span></div>
+<div class="credit-line"><b><span>p. 7</span>写真1-1</b><div><a href="https://www.dvidshub.net/image/7145328">https://www.dvidshub.net/image/7145328</a></div></div>
+<div class="credit-line"><b><span>p. 7</span>写真1-2</b><div><a href="https://www.dvidshub.net/image/7145327">https://www.dvidshub.net/image/7145327</a></div></div>
+<div class="credit-line"><b><span>p. 33</span>写真2-3</b><div><a href="https://www.dvidshub.net/image/7145326">https://www.dvidshub.net/image/7145326</a></div></div>
+<div class="work">49th SFS unveils newest robotic companions<span>Isaiah Pedrazzini, 49th Wing</span></div>
+<div class="credit-line"><b><span>p. 10</span>写真1-3</b><div><a href="https://www.dvidshub.net/image/7772889">https://www.dvidshub.net/image/7772889</a></div></div>
+<div class="credit-line"><b><span>p. 34</span>写真2-5</b><div><a href="https://www.dvidshub.net/image/7772885">https://www.dvidshub.net/image/7772885</a></div></div>
+<div class="work">Tyndall brings in the big dogs<span>Anabel Del Valle, 325th Fighter Wing</span></div>
+<div class="credit-line"><b><span>p. 33</span>写真2-4</b><div><a href="https://www.dvidshub.net/image/6570934">https://www.dvidshub.net/image/6570934</a></div></div>
+<div class="work">CHAPPIE<span>Jordan Thompson, Space Base Delta 2</span></div>
+<div class="credit-line"><b><span>p. 71</span>写真3-1 左</b><div><a href="https://www.dvidshub.net/image/8736412">https://www.dvidshub.net/image/8736412</a></div></div>
+<div class="credit-line"><b><span>p. 71</span>写真3-1 右</b><div><a href="https://www.dvidshub.net/image/8736413">https://www.dvidshub.net/image/8736413</a></div></div>
+<div class="credit-line"><b>利用条件</b><div><a href="https://www.dvidshub.net/about/copyright">https://www.dvidshub.net/about/copyright</a></div></div>
+<div class="notice">The appearance of U.S. Department of War (DoW) visual information does not imply or constitute DoW endorsement.</div>
+<div class="credit-head"><b>Isaac Lab</b><span>公式チュートリアル掲載画面</span></div>
+<div class="credit-line"><b><span>p. 54</span>図2-30</b><div>v3.0.0-EA「Importing a New Asset」より。座標軸を拡大。</div></div>
+<a href="https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-EA/docs/source/how-to/import_new_asset.rst">https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-EA/docs/source/how-to/import_new_asset.rst</a>
+</div>
