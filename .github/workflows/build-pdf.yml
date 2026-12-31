@@ -1,4 +1,4 @@
-name: Build book PDFs
+name: Build basic edition PDF
 
 on:
   push:
@@ -58,25 +58,22 @@ jobs:
         run: |
           npm ci
           npx playwright install --with-deps chromium
-      - name: Build full edition
-        run: npm run build -- --executable-browser "$(node -e 'console.log(require("playwright").chromium.executablePath())')"
       - name: Build basic edition
-        run: node scripts/build-basic.mjs
-      - name: Validate PDFs
+        run: npm run build
+      - name: Validate basic edition
         run: |
           python - <<'PY'
           import pymupdf
-          for name in ("isaaclab-book.pdf", "isaaclab-book-basic.pdf"):
-              with pymupdf.open("dist/" + name) as doc:
-                  assert len(doc) >= 2 and not doc.is_encrypted
-                  print(name, len(doc), "pages")
+          with pymupdf.open("dist/isaaclab-book-basic.pdf") as doc:
+              assert not doc.is_encrypted and doc[-1].get_images()
+              chapters = [title for _, title, _ in doc.get_toc() if title.startswith("第") and "章 " in title]
+              assert [title.split("章 ")[0] for title in chapters] == ["第1", "第2", "第3"], chapters
+              print(len(doc), "pages")
           PY
       - uses: actions/upload-artifact@v4
         with:
           name: book-pdfs
-          path: |
-            dist/isaaclab-book.pdf
-            dist/isaaclab-book-basic.pdf
+          path: dist/isaaclab-book-basic.pdf
           if-no-files-found: error
           retention-days: 14
 
@@ -95,21 +92,20 @@ jobs:
         with:
           name: book-pdfs
           path: generated
-      - name: Commit updated PDFs
+      - name: Commit updated basic PDF
         run: |
           git fetch origin main
           if [ "$(git rev-parse origin/main)" != "${GITHUB_SHA}" ]; then
-            echo "main has moved; the newer run will publish PDFs."
+            echo "main has moved; the newer run will publish the PDF."
             exit 0
           fi
-          cp generated/isaaclab-book.pdf docs/isaaclab-book.pdf
           cp generated/isaaclab-book-basic.pdf docs/isaaclab-book-basic.pdf
-          git add docs/isaaclab-book.pdf docs/isaaclab-book-basic.pdf
+          git add docs/isaaclab-book-basic.pdf
           if git diff --cached --quiet; then
-            echo "PDFs already up to date."
+            echo "PDF already up to date."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: rebuild book PDFs"
+          git commit -m "chore: rebuild basic PDF"
           git push origin HEAD:main

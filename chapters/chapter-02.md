@@ -32,6 +32,20 @@ else:
 
 条件を一つ増やすたびに、今度はその条件に当てはまらない顔が浮かんできます。そもそも、写真のどこに耳が写っているのかを探すのもひと仕事です。
 
+<h4 class="new">写真で試そう　耳以外に何が見える？</h4>
+
+左右の写真を見て、さきほどのプログラムに渡す耳の形を決めてみましょう。どちらも「三角形」と入力すると、答えは２枚とも「猫」です。
+
+<figure class="field-pair"><div><img src="../assets/chapter-02/Shiba_Inu.jpg" alt="芝生に立つ赤い胴輪の柴犬"><img src="../assets/chapter-02/Focused_cat.jpg" alt="上を見上げる灰色と白の猫"></div><figcaption><b>写真2-1</b>左が柴犬、右が猫。どちらも耳の先がとがっています。</figcaption></figure>
+
+左の写真には緑の草がたくさん写っています。では、「草の上にいれば犬、それ以外は猫」と条件を変えると、次の２枚はどうでしょう？
+
+<figure class="field-pair"><div><img src="../assets/chapter-02/Gray-Brown_Tabby_Cat.jpg" alt="草の上に座る長毛の猫"><img src="../assets/chapter-02/Shiba_Inu_dog.jpg" alt="石垣のそばに立つ柴犬"></div><figcaption><b>写真2-2</b>左が猫、右が柴犬。右の柴犬が歩いているのは舗装された道です。</figcaption></figure>
+
+今度は２枚とも外れました。別の写真で試すと、動物の姿よりも背景に頼っていたことに気づきます。
+
+<div class="image-source">出典　Wikimedia Commons<br>写真2-1　左　Yozakura（Public Domain）　／　右　IMelkorDelta（CC0）<br>写真2-2　左　Miscellaneous contributor（CC0）　／　右　作者不詳（CC0）</div>
+
 <h4 class="new">写真と答えをセットで渡してみる</h4>
 
 今度は「犬」「猫」と正解を書き添えた写真をたくさん用意します。この正解を**ラベル**と呼びます。
@@ -241,6 +255,18 @@ while True:
 
 **LiDAR（ライダー）**の一例では、レーザー光を出してから反射して戻るまでの時間を測ります。光の速さと往復時間を掛け、２で割ると片道の距離です。いろいろな方向の測定結果を空間に並べると、物の表面を描く**点群**ができます。
 
+<h4 class="new">充電場所に戻るには、何を測る？</h4>
+
+手前の黒い台が充電用のドックです。ロボットをあと少し前に進めたいとき、ドックまでの距離さえわかれば十分でしょうか？
+
+<figure class="field-single"><div><img src="../assets/chapter-02/7145326.jpg" alt="白い壁際の黒い充電ドックに近づく四足ロボット"></div><figcaption><b>写真2-3</b>充電ドックに近づく四足ロボット。台と胴体の向きはそろっていますか？</figcaption></figure>
+
+<figure class="field-single"><div><img src="../assets/chapter-02/6570934.jpg" alt="草の上で脚を折りたたんで胴体を低くした四足ロボット"></div><figcaption><b>写真2-4</b>別の四足ロボットを正面から見たところ。胴体と地面のすき間に注目。</figcaption></figure>
+
+台をまたぐとしたら、胴体が低すぎると台にぶつかります。そこで、台の高さに加えて、脚をどれくらい曲げているかも知りたくなります。
+
+<div class="image-source">出典　写真2-3　Yuki Klein, 142nd Wing ／ DVIDS（Public Domain）<br>　　　写真2-4　Anabel Del Valle, 325th Fighter Wing ／ DVIDS（Public Domain）</div>
+
 <h4 class="new">指令した角度と、実際の角度は同じ？</h4>
 
 右前脚の関節を90度まで曲げる指令を送りました。ところが、実際に測るとまだ60度。動いている途中かもしれませんし、何かに引っかかったのかもしれません。
@@ -277,7 +303,7 @@ print(right - left)  # 15
 
 このように、環境の状況を表す**状態**と、エージェントに渡す**観測**は区別して考えます。シミュレータから直接リンゴの座標を受け取って練習したら、実機では誰がその座標を渡してくれるでしょうか。
 
-> **COLUMN　カメラがなくても歩ける？**
+> **ちょっと考えてみよう　カメラがなくても歩ける？**
 >
 > 平らな床で姿勢を保つなら、関節角度や胴体の傾きだけでも歩行を学べる場合があります。ところが、次の一歩で段差をまたぎたいときには、足がぶつかる前に段差を知る手段がほしくなります。まず決めたいのは「どんな場所を歩かせたいか」です。
 
@@ -347,7 +373,7 @@ print(round(neuron(0.2, 0.6), 2))  # 0.44
 
 **Colab 2.4**　１組目の重み0.8を−３に変えてみましょう。合計が負になると、最後の `max` が０を返します。2.1節の耳や背景の重みのように、学習で調整する数値を**パラメータ**と呼びます。
 
-> **COLUMN　ロボットの頭脳をコピーできる？**
+> **ちょっと考えてみよう　ロボットの頭脳をコピーできる？**
 >
 > 同じ構造の方策に学習済みの重みやバイアスを読み込めます。ただし、実機で左右の脚の順番が逆なら、右を支えたいときに左が動きます。観測の換算方法や、指令を送る間隔も大切です。
 
@@ -442,7 +468,7 @@ for name, (distance, angle) in runs.items():
 
 表をコピーして使います。たとえば②の予想欄に「転ぶのを避けて立ち止まりそう」と書き、実験後に結果を追記します。
 
-> **COLUMN　往復するだけで高得点？**
+> **ちょっと考えてみよう　往復するだけで高得点？**
 >
 > 前に出た分だけ加点して後退を無視すると、同じ場所を往復しても点が増えます。こんな採点の抜け道を利用する振る舞いを「報酬ハッキング」と呼びます。
 
@@ -549,7 +575,7 @@ for i in range(iterations):
 
 <figure><img src="../assets/chapter-02/curve.svg" alt="練習とともに平均報酬が変化する様子の模式図。実測値ではない。"><figcaption><b>図2-28</b>練習とともに平均報酬が変化する様子の模式図。実測値ではない。</figcaption></figure>
 
-> **COLUMN　長く練習すれば必ず上達する？**
+> **ちょっと考えてみよう　長く練習すれば必ず上達する？**
 >
 > グラフが横ばいになったら、初期・中期・最後の動画を見比べてください。安定して歩けるようになったのか、転倒を恐れて動かなくなったのか。点数だけでは区別しにくいことがあります。
 
@@ -563,7 +589,9 @@ for i in range(iterations):
 
 この章では、胴体の前をX、左をY、上をZの正の向きとします。最初は部屋の軸と胴体の軸がそろっているとしましょう。左へ90度回ったあとの胴体の前は、部屋から見れば＋Yです。
 
-<figure class="sim-axis"><img src="../assets/chapter-05/urdf-model.jpg" alt="Isaac Simの画面。左下にXYZの軸、中央に四足ロボットが見える。"><figcaption><span class="axis-zoom"><img src="../assets/chapter-05/urdf-model.jpg" alt="画面左下の座標軸の拡大"></span><b>参考画面</b>左下の軸を拡大しました。X・Y・Zの印は、画面から見た空間の向きを示します。ロボットの鼻先がXを向くとは限りません。<br>出典　<a href="https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/how-to/import_new_asset.html">Isaac Lab公式チュートリアル</a>（第５章から再掲）</figcaption></figure>
+<figure class="sim-axis"><img src="../assets/chapter-05/urdf-model.jpg" alt="Isaac Simの画面。左下にXYZの軸、中央に四足ロボットが見える。"><figcaption><span class="axis-zoom"><img src="../assets/chapter-05/urdf-model.jpg" alt="画面左下の座標軸の拡大"></span><b>参考画面</b>左下の軸を拡大しました。X・Y・Zの印は、画面から見た空間の向きを示します。ロボットの鼻先がXを向くとは限りません。</figcaption></figure>
+
+<div class="image-source">出典　参考画面　<a href="https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/how-to/import_new_asset.html">Isaac Lab公式チュートリアル</a></div>
 
 <h4 class="new">位置と姿勢を分けて考える</h4>
 
@@ -712,7 +740,7 @@ obs = observe()
 
 これは仮定を置いた計算です。台数を増やせば計算量も増えますし、１台が４年以上続けて歩いた経験とも違います。
 
-> **COLUMN　一時停止して席を立ったら？**
+> **ちょっと考えてみよう　一時停止して席を立ったら？**
 >
 > 物理計算を止めてコーヒーをいれに行けば、戻ったときもボールは空中です。処理速度を比べる実験では、最初の読み込みや一時停止を含めたかどうかも記録しておきましょう。
 

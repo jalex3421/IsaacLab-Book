@@ -490,3 +490,26 @@ body:not(.chapter) > .level2 > h2 {
 }
 .author-profile p:first-child { margin-top: 0; }
 .author-profile p:last-child { margin-bottom: 0; }
+
+/* 第1・2章の実写。ロボットの足先は切らず、犬と猫は同じ枠で比較する。 */
+:is(.ch-1, .ch-2) .field-single img { height: 49mm; object-fit: contain; }
+.ch-2 .field-pair > div { display: flex; gap: 3mm; }
+.ch-2 .field-pair img { width: calc(50% - 1.5mm); height: 44mm; object-fit: cover; }
+.ch-2 .field-pair img[src$="Focused_cat.jpg"] { object-position: center 25%; }
+
+/* 写真・参考画面と同じページの本文下端に出典を置く。 */
+:is(.ch-1, .ch-2) .image-source {
+  float-reference: page;
+  float: bottom;
+  width: 100%;
+  border-top: 0.5pt solid #bac6cb;
+  padding-top: 1.4mm;
+  margin-top: 2mm;
+  color: #485963;
+  font: 7pt/1.45 var(--sans);
+  text-align: left;
+  break-inside: avoid;
+}
+.ch-2 figure.sim-axis { margin: 2mm 0 0; }
+.ch-2 .sim-axis > img { width: 47%; }
+.ch-2 img[src$="/axes.svg"] { width: 94%; margin-inline: auto; }

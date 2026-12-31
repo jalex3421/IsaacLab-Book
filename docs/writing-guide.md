@@ -64,7 +64,7 @@
 
 最初と最後のコマを手で隠してみましょう。脚はいま上がっていますか、下りていますか？
 
-> **COLUMN　時間を逆にしたら？**
+> **ちょっと考えてみよう　時間を逆にしたら？**
 >
 > 右から左に読んでも真ん中の絵は同じです。動きの向きを知るには、前後のコマが役立ちます。
 ```
@@ -111,7 +111,9 @@ Node.js 22.12.0 以上を用意し、リポジトリのルートで実行しま�
 
 ```sh
 npm ci
-npx playwright install --only-shell chromium
+npx playwright install chromium
+python3 -m venv .venv
+.venv/bin/python3 -m pip install pymupdf==1.26.6
 npm run build
 ```
 
@@ -121,12 +123,12 @@ npm run build
 npm run build
 ```
 
-PDFは `dist/isaaclab-book.pdf` に出力されます。全章PDFを公開するときは、確認済みの出力を [docs/isaaclab-book.pdf](isaaclab-book.pdf) にコピーして原稿と一緒にコミットします。執筆中は `npm run preview` でブラウザーに表示できます。
+基礎編（第1〜3章）のPDFは `dist/isaaclab-book-basic.pdf` に出力されます。執筆中は `npm run preview` で本文を確認できます。裏表紙はPDF出力時に追加します。
 
 <details>
 <summary>原稿・図版・組版の設定</summary>
 
-- 原稿は `chapters/` のMarkdownを編集します。新しい章は `vivliostyle.config.js` の `entry` に掲載順で追加します。
+- 本文は `chapters/`、基礎編の前書き・おわりに・出典は `editions/basic/` で編集します。第4章以降の下書きは `Draft/` に置きます。収録する章は `vivliostyle.config.js` の `entry` に掲載順で追加します。
 - 図版は `assets/` に置き、原稿から `../assets/` で参照します。Mermaidのコードブロックは自動でSVGに変換されます。
 - 文字サイズや余白は `book.css` で調整します。
 - Linuxで日本語フォントがない場合は、Noto Sans CJK JPとNoto Serif CJK JPをインストールしてください。
@@ -137,7 +139,7 @@ PDFは `dist/isaaclab-book.pdf` に出力されます。全章PDFを公開する
 
 ## 仕上げの確認
 
-`dist/isaaclab-book.pdf` を開き、今回のページと前後のページを原寸と見開きの両方で見ます。
+`dist/isaaclab-book-basic.pdf` を開き、今回のページと前後のページを原寸と見開きの両方で見ます。
 
 - [ ] 見出しの語尾だけが折り返されていない。図とキャプション、問いと選択肢が離れていない。
 - [ ] 印刷サイズでラベルやコードが読める。表の最終列が切れず、不要な空白ページがない。
