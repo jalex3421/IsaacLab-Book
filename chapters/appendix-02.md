@@ -23,7 +23,7 @@
 
 第6・7章の学習実行、学習済み方策の評価、実機への転送は、この初稿の確認範囲に含めません。
 
-<h4 class="new">図1-1　写真の出典と利用条件</h4>
+<h4 class="new">図1-2　写真の出典と利用条件</h4>
 
 ４点ともWikimedia Commons掲載の写真です。各写真は縦横比を保って縮小し、JPEGで再保存しました。掲載画像にはそれぞれ原写真と同じライセンスを適用しています。
 
@@ -79,6 +79,6 @@ The appearance of U.S. Department of War (DoW) visual information does not imply
 - 写真2-1 左　[Shiba Inu.jpg](https://commons.wikimedia.org/wiki/File:Shiba_Inu.jpg) ／ Yozakura（Public Domain）
 - 写真2-1 右　[Focused cat.jpg](https://commons.wikimedia.org/wiki/File:Focused_cat.jpg) ／ IMelkorDelta（CC0）
 - 写真2-2 左　[Gray-Brown Tabby Cat.jpg](https://commons.wikimedia.org/wiki/File:Gray-Brown_Tabby_Cat.jpg) ／ Miscellaneous contributor（CC0）
-- 写真2-2 右　[Shiba Inu dog.jpg](https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg) ／ 作者不詳（CC0）
+- 写真2-2 右　[Shiba Inu dog.jpg](https://commons.wikimedia.org/wiki/File:Shiba_Inu_dog.jpg)（CC0）
 
 [CC0 1.0 全世界](https://creativecommons.org/publicdomain/zero/1.0/)　犬と猫の写真は、紙面に合わせて一部をトリミングしました。

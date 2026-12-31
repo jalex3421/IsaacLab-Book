@@ -11,4 +11,4 @@
 さらに試したい人は、巻末の公式リソースを参考にしてください。
 
 - [本書の公開リポジトリ](https://github.com/jalex3421/IsaacLab-Book)
-- [第2章の実験ノート](https://github.com/jalex3421/IsaacLab-Book/blob/main/assets/chapter-02/README.md)
+- [第2章の実験ノート（GitHub）](https://github.com/tyukei/IsaacLab-Book-Colab)<br>https://github.com/tyukei/IsaacLab-Book-Colab

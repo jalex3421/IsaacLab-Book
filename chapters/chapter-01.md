@@ -6,7 +6,7 @@
 
 この章では、四足ロボットが歩き方を覚える仕組みと、仮想空間で練習した動きを実機で試すまでの道のりを紹介します。
 
-<figure><img src="../assets/chapter-01/opening.svg" alt="脚の関節を動かして前進する四足ロボットの模式図"></figure>
+<figure><figcaption><b>図1-1</b>脚の関節を動かして前へ進む四足ロボット（模式図）</figcaption><img src="../assets/chapter-01/opening.svg" alt="脚の関節を動かして前進する四足ロボットの模式図"></figure>
 
 <div class="goal"><strong>この章の目的</strong><ul><li>四足ロボットを例に、強化学習の考え方をつかむ。</li><li>シミュレーションでどんな実験ができるかを知る。</li><li>仮想空間で覚えた動きを実機で試すときの課題を考える。</li></ul></div>
 
@@ -16,23 +16,19 @@
 
 林道に立つ四足ロボット、床に座る人型ロボット。下の段も見てください。工場のアームと、車輪で走るロボットでは、動かす場所がずいぶん違いますね。
 
-<figure><div class="robot-photos"><div><img src="../assets/chapter-01/spot.jpg" alt="四足歩行ロボットの実写。Spot"><strong>四足歩行　Spot</strong></div><div><img src="../assets/chapter-01/nao.jpg" alt="人型ロボットの実写。NAO"><strong>人型　NAO</strong></div><div><img src="../assets/chapter-01/arm.jpg" alt="産業用アームロボットの実写。KUKA"><strong>産業用アーム　KUKA</strong></div><div><img src="../assets/chapter-01/tb.jpg" alt="車輪型ロボットの実写。TurtleBot3 Burger"><strong>車輪型　TurtleBot3 Burger</strong></div></div><figcaption><b>図1-1</b>４種類のロボット。</figcaption></figure>
+<figure><figcaption><b>図1-2</b>脚・腕・車輪を使って動く４種類のロボット</figcaption><div class="robot-photos"><div><img src="../assets/chapter-01/spot.jpg" alt="四足歩行ロボットの実写。Spot"><strong>四足歩行　Spot</strong></div><div><img src="../assets/chapter-01/nao.jpg" alt="人型ロボットの実写。NAO"><strong>人型　NAO</strong></div><div><img src="../assets/chapter-01/arm.jpg" alt="産業用アームロボットの実写。KUKA"><strong>産業用アーム　KUKA</strong></div><div><img src="../assets/chapter-01/tb.jpg" alt="車輪型ロボットの実写。TurtleBot3 Burger"><strong>車輪型　TurtleBot3 Burger</strong></div></div></figure>
 
 ここで、左上のロボットの前脚に注目してみましょう。車輪なら回し続ければ前に進めそうです。では、脚の場合はどうでしょう。
-
-<div class="image-source">出典　図1-1　Wikimedia Commons（撮影者・ライセンス）<br>Spot　Jonte（CC BY-SA 4.0）　／　NAO　Jiuguang Wang（CC BY-SA 3.0）<br>KUKA　Mixabest（CC BY-SA 3.0）　／　TurtleBot3　Kuscu0（CC BY-SA 4.0）</div>
 
 <h4 class="new">足先から、脚の付け根までたどってみよう</h4>
 
 歩行試験中の四足ロボットです。まず、手前に見える２本の脚を、地面から胴体まで指でたどってみてください。
 
-<figure class="field-single"><div><img src="../assets/chapter-01/7145328.jpg" alt="斜め前から見た四足ロボット。奥の脚が胴体に隠れている。"></div><figcaption><b>写真1-1</b>斜め前から見ると、奥の脚の付け根が胴体に隠れます。</figcaption></figure>
+<figure class="field-single"><figcaption><b>写真1-1</b>斜め前から見ると、奥の脚の付け根が胴体に隠れます。</figcaption><div><img src="../assets/chapter-01/7145328.jpg" alt="斜め前から見た四足ロボット。奥の脚が胴体に隠れている。"></div></figure>
 
-<figure class="field-single"><div><img src="../assets/chapter-01/7145327.jpg" alt="横から見た四足ロボット。脚が途中で折れ曲がっている。"></div><figcaption><b>写真1-2</b>横から見ると、脚がどこで曲がっているかがよくわかります。</figcaption></figure>
+<figure class="field-single"><figcaption><b>写真1-2</b>横から見ると、脚がどこで曲がっているかがよくわかります。</figcaption><div><img src="../assets/chapter-01/7145327.jpg" alt="横から見た四足ロボット。脚が途中で折れ曲がっている。"></div></figure>
 
 曲がったところを少し伸ばすと、足先はどちらへ動くでしょうか。次の図では、１本の脚に絞って動きを追ってみましょう。
-
-<div class="image-source">出典　写真1-1・1-2　Yuki Klein, 142nd Wing ／ DVIDS（Public Domain）</div>
 
 <h4 class="new">ロボットを歩かせるには？</h4>
 
@@ -45,7 +41,7 @@
 3. 右前脚を地面につける。
 4. ほかの脚も順番に動かす。
 
-<figure><img src="../assets/chapter-01/step.svg" alt="手前の前脚に注目してみましょう（模式図）"><figcaption><b>図1-2</b>手前の前脚に注目してみましょう（模式図）</figcaption></figure>
+<figure><figcaption><b>図1-3</b>手前の前脚に注目してみましょう（模式図）</figcaption><img src="../assets/chapter-01/step.svg" alt="手前の前脚に注目してみましょう（模式図）"></figure>
 
 しかし、実際にプログラムを書こうとすると、いくつもの疑問が浮かんできます。
 
@@ -71,7 +67,7 @@
 
 最初は脚をばたつかせるだけだったロボットが、何度も試行錯誤を繰り返すうちに、少しずつバランスを取れるようになり、やがて前に進めるようになるかもしれません。
 
-<figure><img src="../assets/chapter-01/learn.svg" alt="試行錯誤で動きが変わっていくイメージ"><figcaption><b>図1-3</b>試行錯誤で動きが変わっていくイメージ</figcaption></figure>
+<figure><figcaption><b>図1-4</b>試行錯誤で動きが変わっていくイメージ</figcaption><img src="../assets/chapter-01/learn.svg" alt="試行錯誤で動きが変わっていくイメージ"></figure>
 
 このように、試行錯誤を通じて、より多くの報酬（得点）を得られる行動を学習する機械学習の手法を、**強化学習（Reinforcement Learning）**と呼びます。
 
@@ -79,7 +75,7 @@
 
 <h4 class="new">何度転べば、歩けるようになるのか？</h4>
 
-ロボットが歩き方を覚えるまでに、いったい何回の練習が必要なのでしょうか。
+歩き方を覚えるまで、練習は何回必要でしょうか？
 
 100回でしょうか。１万回でしょうか。それとも100万回でしょうか。歩き始めるまでの回数は、ロボットの体や練習のしかたによって変わります。
 
@@ -92,9 +88,9 @@
 | 1,000回 | ２時間46分40秒 |
 | 10,000回 | 27時間46分40秒 |
 
-途中でバッテリーが切れてしまうかもしれません。何度も転倒しているうちに、部品が壊れてしまうかもしれません。
+１万回なら、歩く時間を除いても丸１日以上です。
 
-１万回なら、起こすだけで丸１日以上です。しかも、ここにはロボットが実際に歩いている時間が１秒も含まれていません。
+<figure class="robot-field"><figcaption><b>写真1-3</b>充電ステーションに並んだ２台のVision 60</figcaption><img src="../assets/chapter-01/7772889.jpg" alt="２台の四足ロボットが脚を折りたたんで充電している。"><div>練習の途中でバッテリーが切れたら、充電の時間も必要ですね。何度も転んで部品が壊れたら、修理にも時間がかかります。</div></figure>
 
 **それなら、コンピューターの中にもう一つの世界を作り、そこでロボットを練習させてみてはどうでしょうか？**
 
@@ -106,7 +102,7 @@
 
 #### コンピューターの中にも重力がある
 
-<figure><img src="../assets/chapter-01/drop.svg" alt="重力のある仮想空間でロボットを落とす実験（模式図）"><figcaption><b>図1-4</b>重力のある仮想空間でロボットを落とす実験（模式図）</figcaption></figure>
+<figure><figcaption><b>図1-5</b>重力のある仮想空間でロボットを落とす実験（模式図）</figcaption><img src="../assets/chapter-01/drop.svg" alt="重力のある仮想空間でロボットを落とす実験（模式図）"></figure>
 
 ロボットは重力で落下し、足が床にぶつかります。着地したときに脚が曲がって、そのまま転んでしまうかもしれません。
 
@@ -124,7 +120,7 @@
 
 仮想空間では、ロボットと練習場所をセットで複製できます。一つひとつの練習場所は独立しているので、隣のロボットが転んでも、こちらの練習は続けられます。
 
-<figure><img src="../assets/chapter-01/parallel.svg" alt="練習場所を複製し、別々の動きを同時に試す（模式図）"><figcaption><b>図1-5</b>練習場所を複製し、別々の動きを同時に試す（模式図）</figcaption></figure>
+<figure><figcaption><b>図1-6</b>練習場所を複製し、別々の動きを同時に試す（模式図）</figcaption><img src="../assets/chapter-01/parallel.svg" alt="練習場所を複製し、別々の動きを同時に試す（模式図）"></figure>
 
 あるロボットは右脚を踏み出し、別のロボットは左脚を踏み出します。開始早々に転んでしまうロボットもいるでしょう。
 
@@ -165,7 +161,7 @@
 
 同じ四足ロボットを、同じ床に２台並べます。１台には「その場で立っていて」、もう１台には「前に歩いて」と頼みたい。どこを変えれば、練習の内容が変わるでしょうか？
 
-<figure><img src="../assets/chapter-01/goals.svg" alt="その場に立つロボットと前へ歩くロボット"><figcaption><b>図1-6</b>同じ一歩でも、歩く練習では加点、立つ練習では減点の対象になります。</figcaption></figure>
+<figure><figcaption><b>図1-7</b>同じ一歩でも、歩く練習では加点、立つ練習では減点</figcaption><img src="../assets/chapter-01/goals.svg" alt="その場に立つロボットと前へ歩くロボット"></figure>
 
 たとえば、歩く練習では前へ進むほど加点し、立つ練習では最初の位置から離れるほど減点します。機体を取り替えずに、採点のしかたを変えるだけでも、覚えてほしい動きの違いを伝えられます。
 
@@ -175,7 +171,7 @@
 
 「転ばずに５秒間、前へ歩く」というタスクを作ってみましょう。まず、胴体の傾きを測り、次に脚をどこまで曲げるかを決めます。
 
-<figure><img src="../assets/chapter-01/task.svg" alt="平らな床を歩くロボット。胴体の傾きを測り、脚に目標角度を指示する。"><figcaption><b>図1-7</b>歩行タスクの材料。何を測るか、何を指示するかを分けて考えます（概念図）。</figcaption></figure>
+<figure><figcaption><b>図1-8</b>歩行タスクで測るものと脚に出す指令（概念図）</figcaption><img src="../assets/chapter-01/task.svg" alt="平らな床を歩くロボット。胴体の傾きを測り、脚に目標角度を指示する。"></figure>
 
 体の傾きには、もう一つ使い道があります。傾きが大きくなりすぎたら転倒とみなし、練習を終えるのです。同じセンサーの値を、脚を動かす判断にも、最初からやり直す判断にも使えます。
 
@@ -216,7 +212,7 @@
 たとえば、画面のロボットが１歩前に進んだとします。たまたま足が出たのか、歩き方を覚えたのか。見分けるには、同じ条件で練習の前と後に何度か歩かせて、転ばずに進めた距離を比べてみましょう。
 
 <!-- 制作メモ（初稿）
-**未撮影の写真：写真1-3。** 第5章の関節モデルのサンプルを起動し、モデル全体と床が見える画面を撮る。「これはモデルと物理計算の確認。学習済みの動作ではない」とキャプションを付ける。
+**未撮影の写真：写真1-4。** 第5章の関節モデルのサンプルを起動し、モデル全体と床が見える画面を撮る。「これはモデルと物理計算の確認。学習済みの動作ではない」とキャプションを付ける。
 
 撮影時は、①対象のOSとIsaac Sim／Isaac Labの版、②実行したコマンドまたは画面操作、③撮影した時点、④画面で読める成功・失敗の根拠を記録する。画面上の実際の名前と本文の例が異なる場合は、キャプションを実画面に合わせる。
 -->

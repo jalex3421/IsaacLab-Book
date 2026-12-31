@@ -4,11 +4,9 @@
 
 右前脚を上げたとたん、体がぐらり。次はもう少し低く上げる？　それとも、先に左へ体重を移す？　同じ転び方を見ても、試したいことはいくつも浮かびます。
 
-<figure><img src="../assets/chapter-02/try.svg" alt="右前脚を浮かせる前に、どこに重さをかけよう？"><figcaption><b>図2-1</b>右前脚を浮かせる前に、どこに重さをかけよう？</figcaption></figure>
+<figure><figcaption><b>図2-1</b>右前脚を浮かせる前に、どこに重さをかけよう？</figcaption><img src="../assets/chapter-02/try.svg" alt="右前脚を浮かせる前に、どこに重さをかけよう？"></figure>
 
-<img class="qr" src="../assets/chapter-02/colab.svg" alt="第2章のGoogle Colabノートブックへの二次元コード">
-
-[第2章の実験をGoogle Colabで開く](https://colab.research.google.com/github/tyukei/IsaacLab-Book-Colab/blob/main/chapter-02/main.ipynb)
+<div class="notebook-link"><strong>第2章の実験をGoogle Colabで開く</strong><br><a href="https://colab.research.google.com/github/tyukei/IsaacLab-Book-Colab/blob/main/chapter-02/main.ipynb">https://colab.research.google.com/github/tyukei/IsaacLab-Book-Colab/blob/main/chapter-02/main.ipynb</a></div>
 
 コードの左の ▶ を上から順に押しましょう。「学習に使う装置」と表示されたら準備完了です。全節をCPUで試せます。
 
@@ -26,7 +24,7 @@ else:
     print("犬")
 ```
 
-<figure><img src="../assets/chapter-02/ears.svg" alt="耳の形だけで判定したら、左の柴犬も「猫」になる。"><figcaption><b>図2-2</b>耳の形だけで判定したら、左の柴犬も「猫」になる。</figcaption></figure>
+<figure><figcaption><b>図2-2</b>耳の形だけで判定したら、左の柴犬も「猫」になる。</figcaption><img src="../assets/chapter-02/ears.svg" alt="耳の形だけで判定したら、左の柴犬も「猫」になる。"></figure>
 
 柴犬の耳もぴんと立っています。反対に、耳の折れたスコティッシュフォールドは「犬」と判定されそうです。鼻の長さやひげの本数も条件に加えれば、うまくいくでしょうか。
 
@@ -36,21 +34,19 @@ else:
 
 左右の写真を見て、さきほどのプログラムに渡す耳の形を決めてみましょう。どちらも「三角形」と入力すると、答えは２枚とも「猫」です。
 
-<figure class="field-pair"><div><img src="../assets/chapter-02/Shiba_Inu.jpg" alt="芝生に立つ赤い胴輪の柴犬"><img src="../assets/chapter-02/Focused_cat.jpg" alt="上を見上げる灰色と白の猫"></div><figcaption><b>写真2-1</b>左が柴犬、右が猫。どちらも耳の先がとがっています。</figcaption></figure>
+<figure class="field-pair"><figcaption><b>写真2-1</b>左が柴犬、右が猫。どちらも耳の先がとがっています。</figcaption><div><img src="../assets/chapter-02/Shiba_Inu.jpg" alt="芝生に立つ赤い胴輪の柴犬"><img src="../assets/chapter-02/Focused_cat.jpg" alt="上を見上げる灰色と白の猫"></div></figure>
 
 左の写真には緑の草がたくさん写っています。では、「草の上にいれば犬、それ以外は猫」と条件を変えると、次の２枚はどうでしょう？
 
-<figure class="field-pair"><div><img src="../assets/chapter-02/Gray-Brown_Tabby_Cat.jpg" alt="草の上に座る長毛の猫"><img src="../assets/chapter-02/Shiba_Inu_dog.jpg" alt="石垣のそばに立つ柴犬"></div><figcaption><b>写真2-2</b>左が猫、右が柴犬。右の柴犬が歩いているのは舗装された道です。</figcaption></figure>
+<figure class="field-pair"><figcaption><b>写真2-2</b>左が猫、右が柴犬。右の柴犬が歩いているのは舗装された道です。</figcaption><div><img src="../assets/chapter-02/Gray-Brown_Tabby_Cat.jpg" alt="草の上に座る長毛の猫"><img src="../assets/chapter-02/Shiba_Inu_dog.jpg" alt="石垣のそばに立つ柴犬"></div></figure>
 
 今度は２枚とも外れました。別の写真で試すと、動物の姿よりも背景に頼っていたことに気づきます。
-
-<div class="image-source">出典　Wikimedia Commons<br>写真2-1　左　Yozakura（Public Domain）　／　右　IMelkorDelta（CC0）<br>写真2-2　左　Miscellaneous contributor（CC0）　／　右　作者不詳（CC0）</div>
 
 <h4 class="new">写真と答えをセットで渡してみる</h4>
 
 今度は「犬」「猫」と正解を書き添えた写真をたくさん用意します。この正解を**ラベル**と呼びます。
 
-<figure><img src="../assets/chapter-02/model.svg" alt="学習に使わなかった写真で、初めて見る顔にも通用するかを試す。"><figcaption><b>図2-3</b>学習に使わなかった写真で、初めて見る顔にも通用するかを試す。</figcaption></figure>
+<figure><figcaption><b>図2-3</b>学習に使わなかった写真で、初めて見る顔にも通用するかを試す。</figcaption><img src="../assets/chapter-02/model.svg" alt="学習に使わなかった写真で、初めて見る顔にも通用するかを試す。"></figure>
 
 最初のうち、予測はよく外れます。柴犬の写真に「猫」と答えたら、正解の「犬」と比べ、次は犬のほうに高い点がつくように内部の数値を調整します。いろいろな写真でこれを繰り返します。
 
@@ -138,7 +134,7 @@ optimizer.step()
 
 迷路を解くプログラムを考えてみましょう。分かれ道を記録し、行き止まりに出会うたびに引き返す。こんなふうに、探索の手順を人が決める方法も人工知能の研究で扱われてきました。
 
-<figure><img src="../assets/chapter-02/ai.svg" alt="人工知能に含まれる手法の一部。色のついた枠の内側に注目。"><figcaption><b>図2-4</b>人工知能に含まれる手法の一部。色のついた枠の内側に注目。</figcaption></figure>
+<figure><figcaption><b>図2-4</b>人工知能に含まれる手法の一部。色のついた枠の内側に注目。</figcaption><img src="../assets/chapter-02/ai.svg" alt="人工知能に含まれる手法の一部。色のついた枠の内側に注目。"></figure>
 
 **人工知能（AI）**は、判断や探索など、知的な働きをコンピューターで実現しようとする広い分野です。その中に機械学習があります。機械学習のうち、何層も重ねたニューラルネットワークを使う手法を**深層学習**と呼びます。
 
@@ -148,7 +144,7 @@ optimizer.step()
 
 さっきの写真からラベルをすべてはがして、似た写真を二つのグループに分けてもらいましょう。
 
-<figure><img src="../assets/chapter-02/group.svg" alt="色を手がかりに分けた例。どちらのグループにも犬と猫がいる。"><figcaption><b>図2-5</b>色を手がかりに分けた例。どちらのグループにも犬と猫がいる。</figcaption></figure>
+<figure><figcaption><b>図2-5</b>色を手がかりに分けた例。どちらのグループにも犬と猫がいる。</figcaption><img src="../assets/chapter-02/group.svg" alt="色を手がかりに分けた例。どちらのグループにも犬と猫がいる。"></figure>
 
 茶色の犬と茶色の猫が同じ組に入りました。人が期待した組み合わせと違っても、毛色に注目すれば筋が通っています。背景の明るさに注目すれば、また別の組ができそうです。
 
@@ -162,7 +158,7 @@ optimizer.step()
 
 <h4 class="new">小実験　この犬、何犬？</h4>
 
-<figure><img src="../assets/chapter-02/bittle.svg" alt="３枚目は四足ロボットのBittle。あなたならどんなラベルをつける？"><figcaption><b>図2-6</b>３枚目は四足ロボットのBittle。あなたならどんなラベルをつける？</figcaption></figure>
+<figure><figcaption><b>図2-6</b>３枚目は四足ロボットのBittle。あなたならどんなラベルをつける？</figcaption><img src="../assets/chapter-02/bittle.svg" alt="３枚目は四足ロボットのBittle。あなたならどんなラベルをつける？"></figure>
 
 ３枚目は四足ロボットです。ところが、先ほどのモデルが選べる答えは「犬」と「猫」だけです。背景の重みが大きくなったモデルに、同じBittleを畳と芝生の上で見せたらどうなるでしょうか？
 
@@ -185,7 +181,7 @@ optimizer.step()
 
 犬に「おすわり」を覚えてもらう場面を想像してください。
 
-<figure><img src="../assets/chapter-02/sit.svg" alt="合図のあとに腰を下ろしたら、ごほうびを渡す。"><figcaption><b>図2-7</b>合図のあとに腰を下ろしたら、ごほうびを渡す。</figcaption></figure>
+<figure><figcaption><b>図2-7</b>合図のあとに腰を下ろしたら、ごほうびを渡す。</figcaption><img src="../assets/chapter-02/sit.svg" alt="合図のあとに腰を下ろしたら、ごほうびを渡す。"></figure>
 
 「おすわり」と声をかけても、最初はきょとんとしています。しばらくすると、たまたま腰を下ろしました。すかさず、おやつを一つ。これを繰り返すうちに、合図を聞くと座ることが増えてきました。
 
@@ -197,7 +193,7 @@ optimizer.step()
 
 ロボットの体が右に傾きました。右前脚を少し外へ開いたら、傾きが小さくなりました。この一瞬を二つの役割に分けてみましょう。
 
-<figure><img src="../assets/chapter-02/cycle.svg" alt="行動を送ると、環境から次の観測と報酬が返ってくる。"><figcaption><b>図2-8</b>行動を送ると、環境から次の観測と報酬が返ってくる。</figcaption></figure>
+<figure><figcaption><b>図2-8</b>行動を送ると、環境から次の観測と報酬が返ってくる。</figcaption><img src="../assets/chapter-02/cycle.svg" alt="行動を送ると、環境から次の観測と報酬が返ってくる。"></figure>
 
 動きを選ぶ側が**エージェント**です。ここでは、指令を受けて動く脚も、足先が触れる床も、まとめて**環境**に含めます。
 
@@ -214,7 +210,7 @@ optimizer.step()
 
 行動を一つ選んで環境を進める１回分を**ステップ**と呼びます。スタートから終了までのひとまとまりが**エピソード**です。
 
-<figure><img src="../assets/chapter-02/episode.svg" alt="１回目は３回目の指令で転倒。２回目は時間いっぱい続いた例。"><figcaption><b>図2-9</b>１回目は３回目の指令で転倒。２回目は時間いっぱい続いた例。</figcaption></figure>
+<figure><figcaption><b>図2-9</b>１回目は３回目の指令で転倒。２回目は時間いっぱい続いた例。</figcaption><img src="../assets/chapter-02/episode.svg" alt="１回目は３回目の指令で転倒。２回目は時間いっぱい続いた例。"></figure>
 
 １台分のやりとりを疑似コードで書いてみましょう。ここでは終了したら、自分で初期状態に戻す方式にしています。実際のIsaac Labの `step()` は補足情報も返しますが、ここでは省きました。
 
@@ -239,7 +235,7 @@ while True:
 
 目を閉じて、片方の腕をゆっくり上げてみてください。手が肩より高いか低いか、肘がどのくらい曲がっているか、目を閉じたままでもだいたいわかりますよね。
 
-<figure><img src="../assets/chapter-02/sense.svg" alt="ロボットの外を測るセンサーと、自分の体を測るセンサー。"><figcaption><b>図2-10</b>ロボットの外を測るセンサーと、自分の体を測るセンサー。</figcaption></figure>
+<figure><figcaption><b>図2-10</b>ロボットの外を測るセンサーと、自分の体を測るセンサー。</figcaption><img src="../assets/chapter-02/sense.svg" alt="ロボットの外を測るセンサーと、自分の体を測るセンサー。"></figure>
 
 ロボットにも、自分の体の様子を知る手段があります。たとえば脚を持ち上げるとき、関節がどこまで曲がったか、足先が床から離れたかがわかると便利です。
 
@@ -247,7 +243,7 @@ while True:
 
 <h4 class="new">赤いリンゴは、何メートル先？</h4>
 
-<figure><img src="../assets/chapter-02/apple.svg" alt="同じ場面を色、奥行き、点の集まりで表した模式図。"><figcaption><b>図2-11</b>同じ場面を色、奥行き、点の集まりで表した模式図。</figcaption></figure>
+<figure><figcaption><b>図2-11</b>同じ場面を色、奥行き、点の集まりで表した模式図。</figcaption><img src="../assets/chapter-02/apple.svg" alt="同じ場面を色、奥行き、点の集まりで表した模式図。"></figure>
 
 **RGBカメラ**は、赤・緑・青の強さを画素ごとに記録します。赤い実と緑の葉を見分けるのに便利です。ただし、写真に大きく写ったリンゴが、近くにあるのか、大きな品種なのかは、１枚だけでは判断に迷います。
 
@@ -259,23 +255,23 @@ while True:
 
 手前の黒い台が充電用のドックです。ロボットをあと少し前に進めたいとき、ドックまでの距離さえわかれば十分でしょうか？
 
-<figure class="field-single"><div><img src="../assets/chapter-02/7145326.jpg" alt="白い壁際の黒い充電ドックに近づく四足ロボット"></div><figcaption><b>写真2-3</b>充電ドックに近づく四足ロボット。台と胴体の向きはそろっていますか？</figcaption></figure>
+<figure class="field-single"><figcaption><b>写真2-3</b>充電ドックとロボットの胴体の向きはそろっている？</figcaption><div><img src="../assets/chapter-02/7145326.jpg" alt="白い壁際の黒い充電ドックに近づく四足ロボット"></div></figure>
 
-<figure class="field-single"><div><img src="../assets/chapter-02/6570934.jpg" alt="草の上で脚を折りたたんで胴体を低くした四足ロボット"></div><figcaption><b>写真2-4</b>別の四足ロボットを正面から見たところ。胴体と地面のすき間に注目。</figcaption></figure>
+<figure class="field-single"><figcaption><b>写真2-4</b>正面から見た四足ロボット。胴体と地面のすき間に注目。</figcaption><div><img src="../assets/chapter-02/6570934.jpg" alt="草の上で脚を折りたたんで胴体を低くした四足ロボット"></div></figure>
 
 台をまたぐとしたら、胴体が低すぎると台にぶつかります。そこで、台の高さに加えて、脚をどれくらい曲げているかも知りたくなります。
 
-<div class="image-source">出典　写真2-3　Yuki Klein, 142nd Wing ／ DVIDS（Public Domain）<br>　　　写真2-4　Anabel Del Valle, 325th Fighter Wing ／ DVIDS（Public Domain）</div>
-
 <h4 class="new">指令した角度と、実際の角度は同じ？</h4>
 
-右前脚の関節を90度まで曲げる指令を送りました。ところが、実際に測るとまだ60度。動いている途中かもしれませんし、何かに引っかかったのかもしれません。
+右前脚に90度と指令を出したのに、測ってみるとまだ60度。動いている途中でしょうか。何かに引っかかったのでしょうか。
 
-<figure><img src="../assets/chapter-02/joint.svg" alt="指令と実測の差は30度。接地の有無は足先で別に調べる。"><figcaption><b>図2-12</b>指令と実測の差は30度。接地の有無は足先で別に調べる。</figcaption></figure>
+<figure><figcaption><b>図2-12</b>指令と実測の差は30度。接地の有無は足先で別に調べる。</figcaption><img src="../assets/chapter-02/joint.svg" alt="指令と実測の差は30度。接地の有無は足先で別に調べる。"></figure>
 
 **エンコーダー**は、軸がどれだけ回ったかを測る部品です。サーボの内部で角度を測っていても、その値を外から読み出せるかは製品によります。
 
 **接触センサー**で足先が床に触れているかを調べると、角度だけではわからない情報が得られます。図では左前脚と右後脚が床に触れています。
+
+<figure class="robot-field"><figcaption><b>写真2-5</b>砂地を進むVision 60。地面に触れている足は何本？</figcaption><img src="../assets/chapter-02/7772885.jpg" alt="横から見た四足ロボット。宙に浮いた足先と地面に近い足先が見える。"><div>足先と、その下の影を見比べてください。地面すれすれの足が体を支えているかどうか、写真だけでわかるでしょうか？</div></figure>
 
 さらに、胴体に取り付けた**IMU（慣性計測装置）**には、加速度センサーや、回転の速さを測るジャイロセンサーがあります。これらの値を組み合わせると、歩いていて体が揺れるときにも傾きを推定できます。
 
@@ -283,7 +279,7 @@ while True:
 
 ここからは、前脚に注目して観測を６個に絞った架空の例を使います。Bittleの実際のセンサー構成とは異なります。角度の単位は度、接地は「触れていれば１、離れていれば０」です。
 
-<figure><img src="../assets/chapter-02/vector.svg" alt="順番も観測の一部。同じ「１」でも、角度と接地では意味が違う。"><figcaption><b>図2-13</b>順番も観測の一部。同じ「１」でも、角度と接地では意味が違う。</figcaption></figure>
+<figure><figcaption><b>図2-13</b>順番も観測の一部。同じ「１」でも、角度と接地では意味が違う。</figcaption><img src="../assets/chapter-02/vector.svg" alt="順番も観測の一部。同じ「１」でも、角度と接地では意味が違う。"></figure>
 
 ```python
 obs = [2, 10, 45, 30, 0, 1]
@@ -297,7 +293,7 @@ print(right - left)  # 15
 
 <h4 class="new">壁の向こうにリンゴがあるとき</h4>
 
-<figure><img src="../assets/chapter-02/wall.svg" alt="上から見た配置と、ロボットのカメラから見える範囲。"><figcaption><b>図2-14</b>上から見た配置と、ロボットのカメラから見える範囲。</figcaption></figure>
+<figure><figcaption><b>図2-14</b>上から見た配置と、ロボットのカメラから見える範囲。</figcaption><img src="../assets/chapter-02/wall.svg" alt="上から見た配置と、ロボットのカメラから見える範囲。"></figure>
 
 シミュレータの中には、壁の向こうのリンゴの位置も記録されています。ところが、ロボットのカメラに写るのは壁だけです。リンゴをそっと取り除いても、カメラ画像は変わりません。
 
@@ -313,7 +309,7 @@ print(right - left)  # 15
 
 お皿の上にリンゴを載せました。右へ転がり始めたら、お皿のどちら側を上げますか？
 
-<figure><img src="../assets/chapter-02/plate.svg" alt="右側を持ち上げて、右へ転がるリンゴにブレーキをかける。"><figcaption><b>図2-15</b>右側を持ち上げて、右へ転がるリンゴにブレーキをかける。</figcaption></figure>
+<figure><figcaption><b>図2-15</b>右側を持ち上げて、右へ転がるリンゴにブレーキをかける。</figcaption><img src="../assets/chapter-02/plate.svg" alt="右側を持ち上げて、右へ転がるリンゴにブレーキをかける。"></figure>
 
 まずは単純に、リンゴの位置だけを見て決めましょう。
 
@@ -330,7 +326,7 @@ def policy(x):
 
 <h4 class="new">十字キーとアナログスティック</h4>
 
-<figure><img src="../assets/chapter-02/pad.svg" alt="決まった候補から選ぶ操作と、傾け具合を指定する操作。"><figcaption><b>図2-16</b>決まった候補から選ぶ操作と、傾け具合を指定する操作。</figcaption></figure>
+<figure><figcaption><b>図2-16</b>決まった候補から選ぶ操作と、傾け具合を指定する操作。</figcaption><img src="../assets/chapter-02/pad.svg" alt="決まった候補から選ぶ操作と、傾け具合を指定する操作。"></figure>
 
 十字キーで「左・停止・右」から一つを選ぶような行動を**離散行動**と呼びます。お皿の傾きを「右に2.3度」のように、範囲の中から細かく指定するのが**連続行動**です。
 
@@ -349,7 +345,7 @@ action = robot_policy(obs)
 
 体の傾きが少し違うだけで、ちょうどよい脚の角度は変わります。すべての場合を条件分岐で書くのは、犬と猫の耳で悩んだとき以上に大変そうです。
 
-<figure><img src="../assets/chapter-02/net.svg" alt="ニューラルネットワークの例。線の一本一本に「重み」がある。"><figcaption><b>図2-17</b>ニューラルネットワークの例。線の一本一本に「重み」がある。</figcaption></figure>
+<figure><figcaption><b>図2-17</b>ニューラルネットワークの例。線の一本一本に「重み」がある。</figcaption><img src="../assets/chapter-02/net.svg" alt="ニューラルネットワークの例。線の一本一本に「重み」がある。"></figure>
 
 ここでは**ニューラルネットワーク**を方策として使います。左の入力層に６個の観測を渡すと、真ん中の隠れ層で複数の値を組み合わせ、右の出力層に４個の値が届きます。
 
@@ -359,7 +355,7 @@ action = robot_policy(obs)
 
 入力を二つだけ取り出しましょう。単位の違う値を扱いやすい大きさに換算して、0.2と0.5になったとします。
 
-<figure><img src="../assets/chapter-02/weight.svg" alt="丸一つの計算。二つの積にバイアスを足す。"><figcaption><b>図2-18</b>丸一つの計算。二つの積にバイアスを足す。</figcaption></figure>
+<figure><figcaption><b>図2-18</b>丸一つの計算。二つの積にバイアスを足す。</figcaption><img src="../assets/chapter-02/weight.svg" alt="丸一つの計算。二つの積にバイアスを足す。"></figure>
 
 ```python
 def neuron(w1, w2):
@@ -385,7 +381,7 @@ print(round(neuron(0.2, 0.6), 2))  # 0.44
 
 どうしてこんなことが起こるのでしょう。あなたも採点係になって、３通りの動きを比べてみてください。ルールは「スタート地点から前に進んだ距離１ mにつき10点」です。
 
-<figure><img src="../assets/chapter-02/score.svg" alt="同じ時間の３通りの試行。あなたが選びたい動きは何番？"><figcaption><b>図2-19</b>同じ時間の３通りの試行。あなたが選びたい動きは何番？</figcaption></figure>
+<figure><figcaption><b>図2-19</b>同じ時間の３通りの試行。あなたが選びたい動きは何番？</figcaption><img src="../assets/chapter-02/score.svg" alt="同じ時間の３通りの試行。あなたが選びたい動きは何番？"></figure>
 
 歩いて１ m進めば10点。跳んで1.5 mなら15点。ごろごろ転がって２ m進めば、なんと20点です。この３通りなら、いちばん高い点がつくのは転がる動きです。
 
@@ -397,7 +393,7 @@ print(round(neuron(0.2, 0.6), 2))  # 0.44
 
 散歩に付き合ってほしいとき、全速力で先に行かれては困ります。目標の速さを毎秒0.5 mにして、そこから外れた分だけ１点から引いてみましょう。前向きを正とします。
 
-<figure><img src="../assets/chapter-02/speed.svg" alt="目標の左右で同じだけ点が下がる。止まっても毎秒１ mでも0.5点。"><figcaption><b>図2-20</b>目標の左右で同じだけ点が下がる。止まっても毎秒１ mでも0.5点。</figcaption></figure>
+<figure><figcaption><b>図2-20</b>目標の左右で同じだけ点が下がる。止まっても毎秒１ mでも0.5点。</figcaption><img src="../assets/chapter-02/speed.svg" alt="目標の左右で同じだけ点が下がる。止まっても毎秒１ mでも0.5点。"></figure>
 
 さらに、胴体が左右に１度傾くごとに0.01点、転倒した瞬間に10点を引きます。以下は１ステップ分の簡単な例です。
 
@@ -416,7 +412,7 @@ print(reward(0.5, 10, False))  # 0.9
 
 コの字形の壁の内側にロボットがいます。ゴールに近づくと加点されますが、まっすぐ進むと壁に突き当たります。
 
-<figure><img src="../assets/chapter-02/maze.svg" alt="近道に見えるＡと、最初に後ろへ下がるＢ。数字は説明用の点数。"><figcaption><b>図2-21</b>近道に見えるＡと、最初に後ろへ下がるＢ。数字は説明用の点数。</figcaption></figure>
+<figure><figcaption><b>図2-21</b>近道に見えるＡと、最初に後ろへ下がるＢ。数字は説明用の点数。</figcaption><img src="../assets/chapter-02/maze.svg" alt="近道に見えるＡと、最初に後ろへ下がるＢ。数字は説明用の点数。"></figure>
 
 | 経路 | １ | ２ | ３ | ４ | ５ | 合計 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -429,7 +425,7 @@ print(reward(0.5, 10, False))  # 0.9
 
 <h4 class="new">演習　背中の水をこぼさずに運べるか？</h4>
 
-<figure><img src="../assets/chapter-02/cup.svg" alt="同じ時間で比べる３案。今回は胴体の最大の傾きを使う。"><figcaption><b>図2-22</b>同じ時間で比べる３案。今回は胴体の最大の傾きを使う。</figcaption></figure>
+<figure><figcaption><b>図2-22</b>同じ時間に進んだ距離と胴体の最大の傾きを比べよう。</figcaption><img src="../assets/chapter-02/cup.svg" alt="同じ時間で比べる３案。今回は胴体の最大の傾きを使う。"></figure>
 
 Ａは速いけれど大きく揺れます。Ｂはゆっくり慎重に歩きます。Ｃはその場に立ったまま。距離１ mに10点を与え、傾き１度につき `w` 点を引きます。
 
@@ -443,6 +439,8 @@ for name, (distance, angle) in runs.items():
 ```
 
 **Colab 2.5**　棒グラフのセルで、上の `w` にあたる `weight` を0.5から４に変えます。どの棒が一番高くなるでしょうか？
+
+<div class="new"></div>
 
 > **答え合わせ**
 >
@@ -462,11 +460,9 @@ for name, (distance, angle) in runs.items():
 
 ④と⑤はどちらも③と比べます。学習に使うステップ数や初期姿勢をそろえ、評価用の動画は同じ角度から同じ長さで撮ります。採点式が違うので、比較には共通の物差しとして移動距離や転倒回数を使いましょう。
 
-<img class="qr" src="../assets/chapter-02/log.svg" alt="実験ノートへの二次元コード">
+<div class="notebook-link"><strong>第2章の実験ノートをGitHubで開く</strong><br><a href="https://github.com/tyukei/IsaacLab-Book-Colab">https://github.com/tyukei/IsaacLab-Book-Colab</a></div>
 
-[実験ノート（記録シート）を開く](https://github.com/jalex3421/IsaacLab-Book/blob/main/assets/chapter-02/README.md)
-
-表をコピーして使います。たとえば②の予想欄に「転ぶのを避けて立ち止まりそう」と書き、実験後に結果を追記します。
+Colabで開き、ドライブにコピーを保存します。2.5節にテキストセルを追加し、②なら「立ち止まりそう」と予想を書き、実験後に結果を追記しましょう。
 
 > **ちょっと考えてみよう　往復するだけで高得点？**
 >
@@ -478,7 +474,7 @@ for name, (distance, angle) in runs.items():
 
 自転車に乗る練習を思い出してください。右にふらつき、慌ててハンドルを切ったら、今度は左に倒れてしまいました。次は少しだけ切ってみよう。そうやって試すうちに、ちょうどよい加減がわかってきます。
 
-<figure><img src="../assets/chapter-02/lunch.svg" alt="昼休みの選択。いつもの定食屋と、気になる新しいラーメン屋。"><figcaption><b>図2-23</b>昼休みの選択。いつもの定食屋と、気になる新しいラーメン屋。</figcaption></figure>
+<figure><figcaption><b>図2-23</b>昼休みの選択。いつもの定食屋と、気になる新しいラーメン屋。</figcaption><img src="../assets/chapter-02/lunch.svg" alt="昼休みの選択。いつもの定食屋と、気になる新しいラーメン屋。"></figure>
 
 今日のお昼も似ています。いつもの定食なら満足できそうです。新しい店は外れかもしれませんが、明日からの大好物が見つかるかもしれません。
 
@@ -486,7 +482,7 @@ for name, (distance, angle) in runs.items():
 
 <h4 class="new">転んだ原因は、最後に動かした脚？</h4>
 
-<figure><img src="../assets/chapter-02/fall.svg" alt="右前脚を上げる前に、すでに体が傾いていたかもしれない。"><figcaption><b>図2-24</b>右前脚を上げる前に、すでに体が傾いていたかもしれない。</figcaption></figure>
+<figure><figcaption><b>図2-24</b>右前脚を上げる前に、すでに体が傾いていたかもしれない。</figcaption><img src="../assets/chapter-02/fall.svg" alt="右前脚を上げる前に、すでに体が傾いていたかもしれない。"></figure>
 
 転んだ瞬間だけを見て「右前脚を上げるのは禁止」と学んでしまったら、一歩も踏み出せなくなりそうです。少し前からの流れをたどってみましょう。
 
@@ -504,7 +500,7 @@ for name, (distance, angle) in runs.items():
 
 苦手な科目で50点を予想していたのに、テストを返してもらうと80点。反対に、得意な科目で95点を期待していたら80点。同じ点数でも受け止め方が変わります。
 
-<figure><img src="../assets/chapter-02/adv.svg" alt="実際の得点から予想を引くと、左は＋30点、右は−15点。"><figcaption><b>図2-25</b>実際の得点から予想を引くと、左は＋30点、右は−15点。</figcaption></figure>
+<figure><figcaption><b>図2-25</b>実際の得点から予想を引くと、左は＋30点、右は−15点。</figcaption><img src="../assets/chapter-02/adv.svg" alt="実際の得点から予想を引くと、左は＋30点、右は−15点。"></figure>
 
 ロボットでも、すでに倒れかけているときと、しっかり立っているときとでは、その先に期待できる点数が違います。そこで、今の状況から先にどれくらいのリターンを期待できるかを予測します。これを**状態価値**と呼びます。
 
@@ -533,7 +529,7 @@ for name, (distance, angle) in runs.items():
 
 <h4 class="new">選手とコーチで役割を分ける</h4>
 
-<figure><img src="../assets/chapter-02/coach.svg" alt="選手は動きを選び、コーチはその状況から先の点を予想する。"><figcaption><b>図2-26</b>選手は動きを選び、コーチはその状況から先の点を予想する。</figcaption></figure>
+<figure><figcaption><b>図2-26</b>選手は動きを選び、コーチはその状況から先の点を予想する。</figcaption><img src="../assets/chapter-02/coach.svg" alt="選手は動きを選び、コーチはその状況から先の点を予想する。"></figure>
 
 行動を選ぶ方策を**Actor（選手）**、価値を見積もる側を**Critic（コーチ）**と呼びます。報酬を計算するのは環境です。コーチも自分の予想と結果を比べながら、予想の精度を上げていきます。
 
@@ -547,7 +543,7 @@ for name, (distance, angle) in runs.items():
 
 4,096台がそれぞれ24ステップ進むと、全部で **98,304件** の経験が集まります。全員が同じ方策を使い、それぞれの経験を持ち寄ります。
 
-<figure><img src="../assets/chapter-02/pool.svg" alt="４行は並列環境の抜粋。途中で転んだ環境だけが再スタートする。"><figcaption><b>図2-27</b>４行は並列環境の抜粋。途中で転んだ環境だけが再スタートする。</figcaption></figure>
+<figure><figcaption><b>図2-27</b>４行は並列環境の抜粋。途中で転んだ環境だけが再スタートする。</figcaption><img src="../assets/chapter-02/pool.svg" alt="４行は並列環境の抜粋。途中で転んだ環境だけが再スタートする。"></figure>
 
 ここからは、PPOの中身が気になる方向けの補足です。初めて読むときは「経験を集め、選手とコーチがそれぞれ学ぶ」と押さえて、次の「練習の回数をどう数える？」へ進んでも大丈夫です。以下は疑似コードです。
 
@@ -573,7 +569,7 @@ for i in range(iterations):
 
 学習が終わったら、保存したActorを１台のロボットで使えます。観測を入力して行動を求めるのが、2.1節で登場した推論です。歩くたびに4,096台を呼び戻す必要はありません。
 
-<figure><img src="../assets/chapter-02/curve.svg" alt="練習とともに平均報酬が変化する様子の模式図。実測値ではない。"><figcaption><b>図2-28</b>練習とともに平均報酬が変化する様子の模式図。実測値ではない。</figcaption></figure>
+<figure><figcaption><b>図2-28</b>練習とともに平均報酬が変化する様子の模式図。実測値ではない。</figcaption><img src="../assets/chapter-02/curve.svg" alt="練習とともに平均報酬が変化する様子の模式図。実測値ではない。"></figure>
 
 > **ちょっと考えてみよう　長く練習すれば必ず上達する？**
 >
@@ -583,21 +579,19 @@ for i in range(iterations):
 
 「前に１ m進んでください」。そう指示したあと、ロボットが左へ90度向きを変えました。もう一度「前へ」と言ったら、どちらに進んでほしいですか？
 
-<figure><img src="../assets/chapter-02/axes.svg" alt="上から見た２種類の座標系。胴体の向きが変わると、赤い軸の向きが変わる。"><figcaption><b>図2-29</b>上から見た２種類の座標系。胴体の向きが変わると、赤い軸の向きが変わる。</figcaption></figure>
+<figure><figcaption><b>図2-29</b>部屋の軸と胴体の軸。向きが変わるのはどちら？</figcaption><img src="../assets/chapter-02/axes.svg" alt="上から見た２種類の座標系。胴体の向きが変わると、赤い軸の向きが変わる。"></figure>
 
 部屋の床に固定しておく物差しが**ワールド座標系**、胴体に取り付けて一緒に動かす物差しが**ローカル座標系**です。物差しの出発点を**原点**、距離を測る向きを**軸**と呼びます。
 
 この章では、胴体の前をX、左をY、上をZの正の向きとします。最初は部屋の軸と胴体の軸がそろっているとしましょう。左へ90度回ったあとの胴体の前は、部屋から見れば＋Yです。
 
-<figure class="sim-axis"><img src="../assets/chapter-05/urdf-model.jpg" alt="Isaac Simの画面。左下にXYZの軸、中央に四足ロボットが見える。"><figcaption><span class="axis-zoom"><img src="../assets/chapter-05/urdf-model.jpg" alt="画面左下の座標軸の拡大"></span><b>参考画面</b>左下の軸を拡大しました。X・Y・Zの印は、画面から見た空間の向きを示します。ロボットの鼻先がXを向くとは限りません。</figcaption></figure>
-
-<div class="image-source">出典　参考画面　<a href="https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/how-to/import_new_asset.html">Isaac Lab公式チュートリアル</a></div>
+<figure class="sim-axis"><figcaption><b>図2-30</b>Isaac Simの画面と左下の座標軸の拡大</figcaption><img src="../assets/chapter-05/urdf-model.jpg" alt="Isaac Simの画面。左下にXYZの軸、中央に四足ロボットが見える。"><div><span class="axis-zoom"><img src="../assets/chapter-05/urdf-model.jpg" alt="画面左下の座標軸の拡大"></span>X・Y・Zの印は、画面から見た空間の向きを示します。ロボットの鼻先がXを向くとは限りません。</div></figure>
 
 <h4 class="new">位置と姿勢を分けて考える</h4>
 
 胴体の中心が部屋の原点からX方向に２ m、Y方向に１ m、床から0.3 mの高さにあるとします。**位置**は３個の数字で書けますが、これだけでは頭がどこを向いているかわかりません。
 
-<figure><img src="../assets/chapter-02/rpy.svg" alt="胴体の各軸まわりの回転。飛行機の動きに置き換えてもよい。"><figcaption><b>図2-30</b>胴体の各軸まわりの回転。飛行機の動きに置き換えてもよい。</figcaption></figure>
+<figure><figcaption><b>図2-31</b>胴体の各軸まわりの回転。飛行機の動きに置き換えてもよい。</figcaption><img src="../assets/chapter-02/rpy.svg" alt="胴体の各軸まわりの回転。飛行機の動きに置き換えてもよい。"></figure>
 
 体の向きや傾きを**姿勢**と呼びます。前後の軸まわりに左右へ傾くのがロール、左右の軸まわりに鼻先が上下するのがピッチ、上下の軸まわりに向きを変えるのがヨーです。位置と姿勢を合わせて**ポーズ**と呼びます。
 
@@ -628,13 +622,13 @@ print(round(math.degrees(90)))   # 5157
 | 角度 | ラジアン（rad） | 180度 = π rad |
 | 角速度 | 毎秒ラジアン（rad/s） | 毎秒１周 = 2π rad/s |
 
-<figure><img src="../assets/chapter-02/giant.svg" alt="体長10 cmのつもりで10 mと入力。身長約1.7 mの人と比べてみよう。"><figcaption><b>図2-31</b>体長10 cmのつもりで10 mと入力。身長約1.7 mの人と比べてみよう。</figcaption></figure>
+<figure><figcaption><b>図2-32</b>体長10 cmを10 mと入力したら？　身長約1.7 mの人と比較。</figcaption><img src="../assets/chapter-02/giant.svg" alt="体長10 cmのつもりで10 mと入力。身長約1.7 mの人と比べてみよう。"></figure>
 
 <h4 class="new">脚を部品に分けてみよう</h4>
 
 脚を曲げたとき、すねの部品そのものはほとんど曲がりません。こうした変形を無視できる物体を**剛体**と呼びます。ロボットを構成する一つひとつの部品が**リンク**、リンクをつなぐ部分が**ジョイント（関節）**です。
 
-<figure><img src="../assets/chapter-02/links.svg" alt="ドアの蝶番は回転、引き出しは直動、ねじ止めした台座は固定。"><figcaption><b>図2-32</b>ドアの蝶番は回転、引き出しは直動、ねじ止めした台座は固定。</figcaption></figure>
+<figure><figcaption><b>図2-33</b>ドアの蝶番は回転、引き出しは直動、ねじ止めした台座は固定。</figcaption><img src="../assets/chapter-02/links.svg" alt="ドアの蝶番は回転、引き出しは直動、ねじ止めした台座は固定。"></figure>
 
 関節を実際に駆動するモーターなどを**アクチュエータ**と呼びます。動かせる方向を独立にいくつ選べるかを数えたものが**自由度**です。
 
@@ -646,7 +640,7 @@ print(round(math.degrees(90)))   # 5157
 
 ロボットが左を向いたまま、床の上をすーっと滑っています。部屋から見た速度はX方向に毎秒0.5 m。ロボットから見ると、前後左右のどの方向に動いているでしょうか。
 
-<figure><img src="../assets/chapter-02/slide.svg" alt="頭は部屋の＋Y向き。移動する向きは部屋の＋X。"><figcaption><b>図2-33</b>頭は部屋の＋Y向き。移動する向きは部屋の＋X。</figcaption></figure>
+<figure><figcaption><b>図2-34</b>頭は部屋の＋Y向き。移動する向きは部屋の＋X。</figcaption><img src="../assets/chapter-02/slide.svg" alt="頭は部屋の＋Y向き。移動する向きは部屋の＋X。"></figure>
 
 ```python
 from math import pi, cos, sin
@@ -667,7 +661,7 @@ print(round(forward, 2), left)  # 0.0 -0.5
 
 ボールが落ちる様子をパラパラ漫画にしてみましょう。最初は手を離したところ。次のページではほんの少し下へ。その次は、もう少し大きく下へ動かします。
 
-<figure><img src="../assets/chapter-02/ball.svg" alt="同じ時間を４区間と８区間に分けた例。点は同じボールの位置を示す。"><figcaption><b>図2-34</b>同じ時間を４区間と８区間に分けた例。点は同じボールの位置を示す。</figcaption></figure>
+<figure><figcaption><b>図2-35</b>同じ時間を４区間と８区間に分けて記録したボールの位置。</figcaption><img src="../assets/chapter-02/ball.svg" alt="同じ時間を４区間と８区間に分けた例。点は同じボールの位置を示す。"></figure>
 
 シミュレータも小さな時間の区切りごとに、物体の速度や位置を計算します。物理計算１回で進める時間を**時間刻み（dt）**と呼びます。
 
@@ -680,7 +674,7 @@ print(1 / dt)  # 200.0
 
 <h4 class="new">時間を粗く刻むと、壁を通り抜ける？</h4>
 
-<figure><img src="../assets/chapter-02/tunnel.svg" alt="両端の位置だけで重なりを調べると、途中の衝突を見落としうる。"><figcaption><b>図2-35</b>両端の位置だけで重なりを調べると、途中の衝突を見落としうる。</figcaption></figure>
+<figure><figcaption><b>図2-36</b>両端の位置だけで重なりを調べると、途中の衝突を見落としうる。</figcaption><img src="../assets/chapter-02/tunnel.svg" alt="両端の位置だけで重なりを調べると、途中の衝突を見落としうる。"></figure>
 
 毎秒10 mで飛ぶボールは、0.1秒で１ mも進みます。１回目は薄い壁の手前、次に調べたときには壁の向こう。両端でしか判定しないと、どちらの時点でも壁と重なっていません。
 
@@ -694,7 +688,7 @@ print(1 / dt)  # 200.0
 
 物理計算を200 Hzで行うとき、方策も毎秒200回呼ぶ必要があるでしょうか。試しに、一つの指令を４回の物理計算で使い続けてみます。
 
-<figure><img src="../assets/chapter-02/time.svg" alt="０秒で最初の指令を出す。40 msで物理計算８回、制御２区間、描画１回。"><figcaption><b>図2-36</b>０秒で最初の指令を出す。40 msで物理計算８回、制御２区間、描画１回。</figcaption></figure>
+<figure><figcaption><b>図2-37</b>40 msで物理計算８回、制御２区間、描画１回。</figcaption><img src="../assets/chapter-02/time.svg" alt="０秒で最初の指令を出す。40 msで物理計算８回、制御２区間、描画１回。"></figure>
 
 Isaac Labでは、１回の環境ステップで物理計算を何回進めるかを `decimation` で設定します。描画の間隔を物理計算の回数で指定するのが `render_interval` です。
 
@@ -734,7 +728,7 @@ obs = observe()
 
 仮想世界の10秒を、手元の時計で２秒かけて計算できたとします。仮想時間を実時間で割った値は５。これが**実時間倍率（RTF）**です。画面が実時間１秒に何枚更新されるかを示すFPSとは別の量です。
 
-<figure><img src="../assets/chapter-02/clock.svg" alt="実時間が２秒進む間に、各環境の時計は10秒進む例。"><figcaption><b>図2-37</b>実時間が２秒進む間に、各環境の時計は10秒進む例。</figcaption></figure>
+<figure><figcaption><b>図2-38</b>実時間が２秒進む間に、各環境の時計は10秒進む例。</figcaption><img src="../assets/chapter-02/clock.svg" alt="実時間が２秒進む間に、各環境の時計は10秒進む例。"></figure>
 
 4,096台がそれぞれ仮想世界で１時間歩けば、合わせて4,096時間。１台分に換算すると約171日です。もし4,096台を動かしたままRTFが10なら、手元の１時間で延べ約4.7年分の経験になります。
 
@@ -772,7 +766,7 @@ print(measure(1, 500, 2))  # 仮の値で (5.0, 250.0)
 
 章の最初に、右前脚を上げたとたんに転んだロボットがいました。あの一瞬に戻って、もう一度動かしてみましょう。
 
-<figure><img src="../assets/chapter-02/again.svg" alt="６個の数字を読み、動きを一つ選び、その先の結果までたどる。"><figcaption><b>図2-38</b>６個の数字を読み、動きを一つ選び、その先の結果までたどる。</figcaption></figure>
+<figure><figcaption><b>図2-39</b>６個の数字を読み、動きを一つ選び、その先の結果までたどる。</figcaption><img src="../assets/chapter-02/again.svg" alt="６個の数字を読み、動きを一つ選び、その先の結果までたどる。"></figure>
 
 観測の末尾は `[0, 1]` 。右前脚はすでに浮いていて、左前脚が床に触れています。方策が右前脚に40度を指示すると、環境は0.005秒ずつ４回進みます。20 ms後には、新しい観測が届きます。
 

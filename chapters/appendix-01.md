@@ -10,7 +10,7 @@
 | 4 | [Isaac Simのインストール案内](https://docs.isaacsim.omniverse.nvidia.com/latest/installation/index.html) | ワークステーション、Python、コンテナー |
 | 5 | [空の場面を作る](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/tutorials/00_sim/create_empty.html) | AppLauncherとSimulationContext |
 | 6 | [関節モデルを操作する](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/tutorials/01_assets/run_articulation.html) | 配置、指令、状態更新、リセット |
-| 7 | [アセットの取り込み](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/how-to/import_new_asset.html) | URDFとMJCFからUSDへの変換 |
+| 7 | [アセットの取り込み](https://github.com/isaac-sim/IsaacLab/blob/v3.0.0-EA/docs/source/how-to/import_new_asset.rst) | URDFとMJCFからUSDへの変換 |
 | 8 | [アセット設定の作成](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/how-to/write_articulation_cfg.html) | ロボットの初期状態と駆動設定 |
 | 9 | [センサー](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/concepts/sensors/index.html) | 各センサーの仕様と制約 |
 | 10 | [バックエンドとプリセット](https://isaac-sim.github.io/IsaacLab/v3.0.0-EA/source/concepts/backends_and_presets.html) | 物理、描画、表示の選択 |
