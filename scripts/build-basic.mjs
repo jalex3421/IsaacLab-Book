@@ -31,7 +31,7 @@ export default { ...base, output: 'body.pdf' };`);
   } else {
     run(join(root,'node_modules','.bin','vivliostyle'), ['build', '--executable-browser', chromium.executablePath()], work);
     const localPython = join(root, '.venv', 'bin', 'python3');
-    run(existsSync(localPython) ? localPython : 'python3', [join(root,'scripts','append-basic-back.py'),join(work,'body.pdf'),join(root,'assets','covers','basic-back.jpg'),join(dist,'isaaclab-book-basic.pdf')]);
+    run(existsSync(localPython) ? localPython : 'python3', [join(root,'scripts','append-basic-back.py'),join(work,'body.pdf'),join(root,'assets','covers','basic-back.png'),join(dist,'isaaclab-book-basic.pdf')]);
   }
 } finally {
   if (!prepareOnly) rmSync(work, {recursive:true, force:true});

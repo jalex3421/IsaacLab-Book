@@ -2,7 +2,7 @@
 
 Pythonの基礎を知っている人向けに、シミュレーションでロボットに歩き方を学ばせ、実機で試すまでを紹介する入門書です。
 
-![『NVIDIA Isaac Labではじめるロボット学習』基礎編の表紙](assets/covers/basic-front.jpg)
+![『NVIDIA Isaac Labではじめるロボット学習』基礎編の表紙](assets/covers/basic-front.png)
 
 ## 目次
 

@@ -40,7 +40,7 @@ function chapterHeading() {
 
 export default defineConfig({
   title: "NVIDIA Isaac Labではじめるロボット学習 基礎編",
-  cover: "assets/covers/basic-front.jpg",
+  cover: "assets/covers/basic-front.png",
   language: "ja",
   size: "A5",
   theme: "./book.css",
