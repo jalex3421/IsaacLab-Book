@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 192">
+  <g stroke="#192f41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect width="224" height="192" rx="16" fill="#e8f2fc" stroke="none"/>
+    <rect x="248" width="224" height="192" rx="16" fill="#fff2cc" stroke="none"/>
+    <rect x="496" width="224" height="192" rx="16" fill="#e6f6f2" stroke="none"/>
+    <path d="M63 99h98" stroke="#218677"/>
+    <rect x="96" y="66" width="32" height="31" rx="4" fill="#ffcc56"/>
+    <path d="M112 28v26m-8-9 8 9 8-9"/>
+    <rect x="315" y="34" width="90" height="65" rx="8" fill="white"/>
+    <circle cx="343" cy="55" r="6" fill="#ffcc56"/>
+    <path d="m321 88 22-16 15 10 19-21 22 24" stroke="#218677"/>
+    <rect x="564" y="34" width="88" height="56" rx="7" fill="white"/>
+    <path d="M608 90v13m-19 0h38"/>
+    <path d="M583 62q25-26 50 0-25 26-50 0z" stroke="#218677"/>
+    <circle cx="608" cy="62" r="6" fill="#218677" stroke="none"/>
+  </g>
+  <g font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" text-anchor="middle" fill="#192f41" font-size="22">
+    <g font-weight="bold">
+      <text x="112" y="139">物理計算エンジン</text>
+      <text x="360" y="139">レンダラー</text>
+      <text x="608" y="139">ビジュアライザー</text>
+    </g>
+    <text x="112" y="169">物体の動き</text>
+    <text x="360" y="169">センサー用の画像</text>
+    <text x="608" y="169">人が確認する画面</text>
+  </g>
+</svg>
