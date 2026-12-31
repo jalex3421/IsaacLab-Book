@@ -20,6 +20,7 @@ try {
   cpSync(join(root, 'book.css'), join(work, 'book.css'));
   // Keep the same manuscript list and relative image paths as the live preview.
   for (const entry of config.entry) {
+    if (entry.rel === "contents") continue;
     const path = typeof entry === 'string' ? entry : entry.path;
     mkdirSync(dirname(join(work, path)), { recursive: true });
     copyFileSync(join(root, path), join(work, path));

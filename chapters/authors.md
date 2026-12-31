@@ -12,7 +12,7 @@
 ### Keita Nakata
 
 <div class="author-profile">
-  <img src="../assets/authors/nakata.jpeg" alt="中田継太のZennプロフィールアイコン">
+  <img src="../assets/authors/nakata.jpeg" alt="Keita NakataのZennプロフィールアイコン">
   <div>
     <p>LLMCraftの代表。2024年『コーヒーの反逆者』でデビューし、2025年『ふな一箸二箸』でNovelJam特別賞を受賞。2026年3月よりIsaacLabを学び。同年12月29日に年内の執筆を思い立ち、共同著者のAleさんの加護の下ぎりぎり間に合う。(ありがとうAleさん!)</p>
   </div>

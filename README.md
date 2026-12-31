@@ -1,19 +1,23 @@
-# NVIDIA Isaac Labではじめるロボット学習
+# Isaac Labではじめるロボット学習
 
 Pythonの基礎を知っている人向けに、シミュレーションでロボットに歩き方を学ばせ、実機で試すまでを紹介する入門書です。
 
-![『NVIDIA Isaac Labではじめるロボット学習』基礎編の表紙](assets/covers/basic-front.png)
+![『Isaac Labではじめるロボット学習』基礎編の表紙](assets/covers/basic-front.png)
 
 ## 目次
 
+- [扉](editions/basic/title.md)
 - [はじめにと本書の読み方](editions/basic/preface.md)
 - [第1章 本書の目的](chapters/chapter-01.md)（naka）
 - [第2章 知っておくべき基礎知識](chapters/chapter-02.md)（naka）
 - [第3章 NVIDIA Isaac Labとは](chapters/chapter-03.md)（ale）
 - [おわりに](editions/basic/end.md)
-- [付録 次に読む公式リソース](chapters/appendix-01.md)
+- [付録　参考資料・関連リンク](chapters/appendix-01.md)
+- [用語集](editions/basic/glossary.md)
+- [索引](editions/basic/index.md)
 - [図版の出典と利用条件](editions/basic/credits.md)
 - [著者紹介](chapters/authors.md)
+- [奥付](editions/basic/colophon.md)
 
 ## 下書き（ビルド対象外）
 

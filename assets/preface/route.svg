@@ -1,28 +1,175 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 516" lang="ja">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 740" lang="ja">
   <title>第1章から第3章へ進む道</title>
   <style>
-    text { font-family: "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; fill: #192f41; }
-    .label { font-size: 22px; font-weight: 700; }
-    .number { font-size: 22px; font-weight: 700; text-anchor: middle; }
-    .heading { font-size: 22px; font-weight: 700; }
-    .road { fill: none; stroke: #218677; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
-    .marker { fill: #fff; stroke: #218677; stroke-width: 3; }
+    text { font-family:"Hiragino Sans","Noto Sans CJK JP","Yu Gothic",sans-serif; font-size:21px; font-weight:700; fill:#192f41; text-anchor:middle }
+    .heading { font-size:24px; text-anchor:start }
+    .white { fill:white; font-size:22px }
+    .road { fill:none; stroke:currentColor; stroke-linecap:round; stroke-width:4; stroke-dasharray:6 9; opacity:.65 }
   </style>
-  <rect width="720" height="185" rx="18" fill="#fff2cc"/>
-  <rect y="187" width="720" height="271" rx="18" fill="#e6f6f2"/>
-  <path d="M17 163l25-17 19 12 10-6 26 16H17zM636 27l18-12 15 8 14-13 21 17z" fill="#f4dda2"/>
-  <path d="M16 444l25-17 19 12 10-6 26 16H16zM639 207l18-11 13 7 13-10 21 14z" fill="#c3e7df"/>
-  <rect y="468" width="720" height="48" rx="16" fill="#e8f2fc"/>
-  <text class="heading" x="88" y="34">第1章　ロボットはどこで歩き方を覚える？</text>
-  <text class="heading" x="30" y="218">第2章　一歩の動きをどう決め、どう採点する？</text>
-  <path class="road" d="M57 65H674Q700 65 700 91v19q0 26-26 26H50q-26 0-26 26v65q0 26 26 26h624q26 0 26 26v18q0 26-26 26H50q-26 0-26 26v18q0 26 26 26h624q26 0 26 26v73h-57"/>
-  <g fill="#218677">
-    <path d="M240 57l13 8-13 8zM480 57l13 8-13 8zM489 128l-13 8 13 8zM249 128l-13 8 13 8z"/>
-    <path d="M16 186l8 13 8-13zM240 245l13 8-13 8zM480 245l13 8-13 8zM489 315l-13 8 13 8zM249 315l-13 8 13 8z"/>
-    <path d="M240 385l13 8-13 8zM480 385l13 8-13 8zM692 455l8 13 8-13zM647 484l-13 8 13 8z"/>
+  <defs>
+    <path id="arrow" d="M-7 -8L5 0 -7 8" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    <g id="peaks">
+      <circle cx="65" cy="10" r="10" fill="#ffbf40"/>
+      <path d="M0 34L29 5 58 34M45 34L64 16 84 34" fill="currentColor" opacity=".35"/>
+      <path d="M18 16L29 5 40 16 34 14 29 18 24 14Z" fill="#fff"/>
+      <path d="M70 34L84 6 98 34M90 34L101 13 112 34" fill="currentColor"/>
+    </g>
+  </defs>
+  <rect y="0" width="720" height="212" rx="20" fill="#fff4d9"/>
+  <rect y="224" width="720" height="292" rx="20" fill="#e5f6ef"/>
+  <rect y="528" width="720" height="212" rx="20" fill="#e8f2fc"/>
+  <g color="#965111" transform="translate(0 0)">
+    <path d="M48 10H149L139 28 149 46H48Z" fill="currentColor"/>
+    <text class="white" x="94" y="36">第1章</text>
+    <text class="heading" x="163" y="37">どこで歩き方を覚える？</text>
+    <use href="#peaks" x="565" y="10"/>
+    <use href="#arrow" transform="translate(698 118) rotate(90)"/>
+    <path class="road" d="M134 78H586H668q30 0 30 30v20q0 30-30 30H586"/>
+    <use href="#arrow" transform="translate(247 78) rotate(0)"/>
+    <use href="#arrow" transform="translate(473 78) rotate(0)"/>
+    <g transform="translate(134 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.1</text>
+      <text y="43">歩き方を覚えるには？</text>
+    </g>
+    <g transform="translate(360 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.2</text>
+      <text y="43">なぜ仮想空間で練習？</text>
+    </g>
+    <g transform="translate(586 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.3</text>
+      <text y="43">Isaac Labとは？</text>
+    </g>
+    <use href="#arrow" transform="translate(22 220) rotate(90)"/>
+    <path class="road" d="M586 158H134H52q-30 0-30 30v84q0 30 30 30H134"/>
+    <use href="#arrow" transform="translate(247 158) rotate(180)"/>
+    <use href="#arrow" transform="translate(473 158) rotate(180)"/>
+    <g transform="translate(586 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.4</text>
+      <text y="43">仮想空間から実機へ</text>
+    </g>
+    <g transform="translate(360 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.5</text>
+      <text y="43">本書のゴール</text>
+    </g>
+    <g transform="translate(134 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">1.6</text>
+      <text y="43">理解度をチェック</text>
+    </g>
+  </g>
+  <g color="#096f62" transform="translate(0 224)">
+    <path d="M48 10H149L139 28 149 46H48Z" fill="currentColor"/>
+    <text class="white" x="94" y="36">第2章</text>
+    <text class="heading" x="163" y="37">一歩をどう決め、どう採点する？</text>
+    <use href="#peaks" x="565" y="10"/>
+    <use href="#arrow" transform="translate(698 118) rotate(90)"/>
+    <path class="road" d="M134 78H586H668q30 0 30 30v20q0 30-30 30H586"/>
+    <use href="#arrow" transform="translate(247 78) rotate(0)"/>
+    <use href="#arrow" transform="translate(473 78) rotate(0)"/>
+    <g transform="translate(134 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.1</text>
+      <text y="43">機械学習とは？</text>
+    </g>
+    <g transform="translate(360 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.2</text>
+      <text y="43">強化学習の一周</text>
+    </g>
+    <g transform="translate(586 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.3</text>
+      <text y="43">何を測る？</text>
+    </g>
+    <use href="#arrow" transform="translate(22 198) rotate(90)"/>
+    <path class="road" d="M586 158H134H52q-30 0-30 30v20q0 30 30 30H134"/>
+    <use href="#arrow" transform="translate(247 158) rotate(180)"/>
+    <use href="#arrow" transform="translate(473 158) rotate(180)"/>
+    <g transform="translate(586 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.4</text>
+      <text y="43">どう動く？</text>
+    </g>
+    <g transform="translate(360 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.5</text>
+      <text y="43">どう採点する？</text>
+    </g>
+    <g transform="translate(134 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.6</text>
+      <text y="43">失敗から学ぶ</text>
+    </g>
+    <use href="#arrow" transform="translate(698 300) rotate(90)"/>
+    <path class="road" d="M134 238H586H668q30 0 30 30v84q0 30-30 30H586"/>
+    <use href="#arrow" transform="translate(247 238) rotate(0)"/>
+    <use href="#arrow" transform="translate(473 238) rotate(0)"/>
+    <g transform="translate(134 238)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.7</text>
+      <text y="43">姿勢と関節を読む</text>
+    </g>
+    <g transform="translate(360 238)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.8</text>
+      <text y="43">時間の刻み方を知る</text>
+    </g>
+    <g transform="translate(586 238)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">2.9</text>
+      <text y="43">自分の課題を作る</text>
+    </g>
+  </g>
+  <g color="#245993" transform="translate(0 528)">
+    <path d="M48 10H149L139 28 149 46H48Z" fill="currentColor"/>
+    <text class="white" x="94" y="36">第3章</text>
+    <text class="heading" x="163" y="37">練習のルールはどこで変える？</text>
+    <use href="#peaks" x="565" y="10"/>
+    <use href="#arrow" transform="translate(22 118) rotate(90)"/>
+    <path class="road" d="M586 78H134H52q-30 0-30 30v20q0 30 30 30H134"/>
+    <use href="#arrow" transform="translate(247 78) rotate(180)"/>
+    <use href="#arrow" transform="translate(473 78) rotate(180)"/>
+    <g transform="translate(586 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.1</text>
+      <text y="43">SimとLabの役割</text>
+    </g>
+    <g transform="translate(360 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.2</text>
+      <text y="43">計算と表示を分ける</text>
+    </g>
+    <g transform="translate(134 78)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.3</text>
+      <text y="43">床と機体を設定する</text>
+    </g>
+    <path class="road" d="M134 158H586"/>
+    <use href="#arrow" transform="translate(247 158) rotate(0)"/>
+    <use href="#arrow" transform="translate(473 158) rotate(0)"/>
+    <g transform="translate(134 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.4</text>
+      <text y="43">指令の流れを追う</text>
+    </g>
+    <g transform="translate(360 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.5</text>
+      <text y="43">報酬の設定を探す</text>
+    </g>
+    <g transform="translate(586 158)">
+      <rect x="-30" y="-18" width="60" height="36" rx="18" fill="currentColor" stroke="white" stroke-width="3"/>
+      <text class="white" y="8">3.6</text>
+      <text y="43">採点を見直す</text>
+    </g>
   </g>
   <g stroke="#192f41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <g transform="translate(34 49) scale(.27)">
+      <g transform="translate(51 79) scale(.31)">
       <path stroke-width="18" d="M-34 0l-17 35 -11 31" stroke="#192f41" fill="none" />
       <path stroke-width="10" d="M-34 0l-17 35 -11 31" stroke="#7b9eac" fill="none" />
       <circle cx="-51" cy="35" r="8" fill="#7b9eac" stroke="#192f41" />
@@ -54,84 +201,6 @@
       <circle cx="39" cy="0" r="4" fill="white" stroke="none" />
       </g>
   </g>
-  <g transform="translate(120 65)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.1</text>
-    <text class="label" text-anchor="middle" y="44">歩き方を学ぶ</text>
-  </g>
-  <g transform="translate(360 65)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.2</text>
-    <text class="label" text-anchor="middle" y="44">仮想空間で練習</text>
-  </g>
-  <g transform="translate(586 65)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.3</text>
-    <text class="label" text-anchor="middle" y="44">練習課題を作る</text>
-  </g>
-  <g transform="translate(120 136)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.6</text>
-    <text class="label" text-anchor="middle" y="44">課題を一文にする</text>
-  </g>
-  <g transform="translate(360 136)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.5</text>
-    <text class="label" text-anchor="middle" y="44">到達点を確かめる</text>
-  </g>
-  <g transform="translate(586 136)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">1.4</text>
-    <text class="label" text-anchor="middle" y="44">実機との違いを見る</text>
-  </g>
-  <g transform="translate(120 253)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.1</text>
-    <text class="label" text-anchor="middle" y="44">機械学習とは？</text>
-  </g>
-  <g transform="translate(360 253)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.2</text>
-    <text class="label" text-anchor="middle" y="44">強化学習の一周</text>
-  </g>
-  <g transform="translate(586 253)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.3</text>
-    <text class="label" text-anchor="middle" y="44">何を測る？</text>
-  </g>
-  <g transform="translate(120 323)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.6</text>
-    <text class="label" text-anchor="middle" y="44">失敗から学ぶ</text>
-  </g>
-  <g transform="translate(360 323)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.5</text>
-    <text class="label" text-anchor="middle" y="44">どう採点する？</text>
-  </g>
-  <g transform="translate(586 323)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.4</text>
-    <text class="label" text-anchor="middle" y="44">どう動く？</text>
-  </g>
-  <g transform="translate(120 393)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.7</text>
-    <text class="label" text-anchor="middle" y="44">姿勢と関節を読む</text>
-  </g>
-  <g transform="translate(360 393)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.8</text>
-    <text class="label" text-anchor="middle" y="44">時間の刻み方を知る</text>
-  </g>
-  <g transform="translate(586 393)">
-    <rect class="marker" x="-30" y="-16" width="60" height="32" rx="16"/>
-    <text class="number" y="8">2.9</text>
-    <text class="label" text-anchor="middle" y="44">自分の課題を作る</text>
-  </g>
-  <text class="heading" x="30" y="500">第3章　Isaac SimとIsaac Labの役割を知る</text>
-  <g transform="translate(586 478)" stroke="#275f99" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M0 28V1h24l-5 7 5 7H0" fill="#ffcc56"/>
-    <path d="M-5 28h10" fill="none"/>
-  </g>
+  <path d="M616 686H673" stroke="#245993" stroke-width="4" stroke-dasharray="6 9"/>
+  <path d="M673 688V655l33 10-33 11" stroke="#192f41" stroke-width="4" stroke-linejoin="round" fill="#ffcc56"/>
 </svg>

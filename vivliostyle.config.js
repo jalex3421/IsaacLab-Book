@@ -39,7 +39,7 @@ function chapterHeading() {
 }
 
 export default defineConfig({
-  title: "NVIDIA Isaac Labではじめるロボット学習 基礎編",
+  title: "Isaac Labではじめるロボット学習 基礎編",
   cover: "assets/covers/basic-front.png",
   language: "ja",
   size: "A5",
@@ -71,14 +71,19 @@ export default defineConfig({
         },
       }),
   entry: [
+    { path: "editions/basic/title.md", title: "扉" },
+    { rel: "contents", title: "目次" },
     { path: "editions/basic/preface.md", title: "はじめにと本書の読み方" },
     "chapters/chapter-01.md",
     "chapters/chapter-02.md",
     "chapters/chapter-03.md",
     "editions/basic/end.md",
     "chapters/appendix-01.md",
+    "editions/basic/glossary.md",
+    "editions/basic/index.md",
     "editions/basic/credits.md",
     { path: "chapters/authors.md", title: "著者紹介" },
+    { path: "editions/basic/colophon.md", title: "奥付" },
   ],
   output: "dist/body.pdf",
 });
