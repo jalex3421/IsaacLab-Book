@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 156" lang="ja">
+<title>読む時点で変わる記録</title>
+<style>text {font-family:"Hiragino Sans","Noto Sans CJK JP",sans-serif;fill:#192f41;font-weight:700;text-anchor:middle}</style>
+<defs>
+<path id="arrow" d="M-15 0H13M3 -10L14 0 3 10" stroke="#197b6f" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+</defs>
+<text x="26" y="44" font-size="26">Ａ</text>
+<rect x="52" y="0" width="194" height="70" rx="15" fill="#e6f6f2"/>
+<text x="149" y="44" font-size="23">角度を読む</text>
+<use href="#arrow" transform="translate(267 35) rotate(0)"/>
+<rect x="287" y="0" width="194" height="70" rx="15" fill="#e8f2fc"/>
+<text x="384" y="44" font-size="23">体を動かす</text>
+<use href="#arrow" transform="translate(502 35) rotate(0)"/>
+<rect x="522" y="0" width="194" height="70" rx="15" fill="#fff2cc"/>
+<text x="619" y="44" font-size="23">表示は45度</text>
+<text x="26" y="130" font-size="26">Ｂ</text>
+<rect x="52" y="86" width="194" height="70" rx="15" fill="#e8f2fc"/>
+<text x="149" y="130" font-size="23">体を動かす</text>
+<use href="#arrow" transform="translate(267 121) rotate(0)"/>
+<rect x="287" y="86" width="194" height="70" rx="15" fill="#e6f6f2"/>
+<text x="384" y="130" font-size="23">角度を読む</text>
+<use href="#arrow" transform="translate(502 121) rotate(0)"/>
+<rect x="522" y="86" width="194" height="70" rx="15" fill="#fff2cc"/>
+<text x="619" y="130" font-size="23">表示は42度</text>
+
+</svg>

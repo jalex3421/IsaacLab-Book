@@ -1,25 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 157">
-  <rect width="162" height="105" rx="12" fill="#e8f2fc"/>
-  <rect x="186" width="162" height="105" rx="12" fill="#e6f6f2"/>
-  <rect x="372" width="162" height="105" rx="12" fill="#fff2cc"/>
-  <rect x="558" width="162" height="105" rx="12" fill="#e8f2fc"/>
-  <path d="M166 51h15m-6-5 6 5-6 5m177-5h15m-6-5 6 5-6 5m177-5h15m-6-5 6 5-6 5" fill="none" stroke="#218677" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  <g font-family="Hiragino Sans,Noto Sans CJK JP,sans-serif" text-anchor="middle" fill="#192f41">
-    <g font-size="22" font-weight="bold">
-      <text x="81" y="34">学習ライブラリ</text>
-      <text x="267" y="34">Isaac Lab</text>
-      <text x="453" y="34">Isaac Sim</text>
-      <text x="639" y="34">GPU</text>
-    </g>
-    <g font-size="20">
-      <text x="81" y="64">RL Games,</text>
-      <text x="81" y="89">rsl_rl など</text>
-      <text x="267" y="64">タスク定義</text>
-      <text x="267" y="89">環境管理</text>
-      <text x="453" y="64">物理・センサー</text>
-      <text x="453" y="89">USD描画</text>
-      <text x="639" y="76">CUDA並列計算</text>
-      <text x="360" y="141">注：Isaac Lab 3.0系列には別の物理・描画構成（Kit-less等）も存在</text>
-    </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 305" lang="ja">
+<title>動きの計算から次の指令まで</title>
+<style>text {font-family:"Hiragino Sans","Noto Sans CJK JP",sans-serif;fill:#192f41;font-weight:700;text-anchor:middle}</style>
+<defs>
+<path id="arrow" d="M-15 0H13M3 -10L14 0 3 10" stroke="#197b6f" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="dog" stroke="#192f41" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <g transform="translate(0 0)">
+      <path stroke-width="18" d="M-34 0l-17 35 -11 31" stroke="#192f41" fill="none" />
+      <path stroke-width="10" d="M-34 0l-17 35 -11 31" stroke="#7b9eac" fill="none" />
+      <circle cx="-51" cy="35" r="8" fill="#7b9eac" stroke="#192f41" />
+      <rect x="-70" y="63" width="22" height="9" rx="4" fill="#192f41" stroke="#192f41" />
+      <path stroke-width="18" d="M47 0l-8 34 -18 32" stroke="#192f41" fill="none" />
+      <path stroke-width="10" d="M47 0l-8 34 -18 32" stroke="#7b9eac" fill="none" />
+      <circle cx="39" cy="34" r="8" fill="#7b9eac" stroke="#192f41" />
+      <rect x="13" y="63" width="22" height="9" rx="4" fill="#192f41" stroke="#192f41" />
+      <path d="M-55 -20Q-90 -23 -85 -47" stroke="#192f41" fill="none" />
+      <rect x="-67" y="-38" width="133" height="49" rx="14" fill="#ffcc56" stroke="#192f41" />
+      <rect x="-30" y="-46" width="52" height="10" rx="4" fill="#218677" stroke="#192f41" />
+      <path d="M-9 -21h9m9 0h9" stroke="#192f41" fill="none" />
+      <path d="M48 -29l16 -30 19 10 -15 32" stroke="#192f41" fill="#218677" />
+      <path d="M56 -60l-3 -24 23 19M88 -63l19 -19 -2 26" stroke="#192f41" fill="#ffcc56" />
+      <rect x="49" y="-66" width="67" height="43" rx="14" fill="#ffcc56" stroke="#192f41" />
+      <rect x="62" y="-59" width="51" height="29" rx="10" fill="#192f41" stroke="#192f41" />
+      <path d="M78 -49v8m20 -8v8" stroke="#a9fff0" fill="none" />
+      <path stroke-width="18" d="M-48 0l23 33 -11 33" stroke="#192f41" fill="none" />
+      <path stroke-width="10" d="M-48 0l23 33 -11 33" stroke="#fff" fill="none" />
+      <circle cx="-25" cy="33" r="8" fill="#fff" stroke="#192f41" />
+      <rect x="-44" y="63" width="22" height="9" rx="4" fill="#192f41" stroke="#192f41" />
+      <path stroke-width="18" d="M39 0l40 22 1 18" stroke="#192f41" fill="none" />
+      <path stroke-width="10" d="M39 0l40 22 1 18" stroke="#fff" fill="none" />
+      <circle cx="79" cy="22" r="8" fill="#fff" stroke="#192f41" />
+      <rect x="72" y="37" width="22" height="9" rx="4" fill="#192f41" stroke="#192f41" />
+      <circle cx="-48" cy="0" r="13" fill="#218677" stroke="#192f41" />
+      <circle cx="39" cy="0" r="13" fill="#218677" stroke="#192f41" />
+      <circle cx="-48" cy="0" r="4" fill="white" stroke="none" />
+      <circle cx="39" cy="0" r="4" fill="white" stroke="none" />
+      </g>
   </g>
+
+</defs>
+<rect x="0" y="0" width="216" height="238" rx="15" fill="#e8f2fc"/>
+<text x="108" y="39" font-size="25">Isaac Sim</text>
+<text x="108" y="211" font-size="22">足が滑る</text>
+<use href="#arrow" transform="translate(234 115) rotate(0)"/>
+<rect x="252" y="0" width="216" height="238" rx="15" fill="#fff2cc"/>
+<text x="360" y="39" font-size="25">Isaac Lab</text>
+<text x="360" y="211" font-size="22">転倒を判定し減点</text>
+<use href="#arrow" transform="translate(486 115) rotate(0)"/>
+<rect x="504" y="0" width="216" height="238" rx="15" fill="#e6f6f2"/>
+<text x="612" y="39" font-size="25">学習ライブラリ</text>
+<text x="612" y="211" font-size="22">方策を更新</text>
+<use href="#dog" transform="translate(99 117) rotate(24) scale(0.65)"/>
+<g stroke="#192f41" stroke-width="4" fill="white">
+<rect x="307" y="70" width="106" height="95" rx="9"/>
+<rect x="337" y="61" width="46" height="17" rx="6" fill="#ffcc56"/>
+<path d="M568 88L613 120 568 152M568 88L613 88 657 120 613 152 568 152M613 120L657 120" fill="none"/>
+<circle cx="568" cy="88" r="11"/><circle cx="568" cy="152" r="11"/>
+<circle cx="613" cy="88" r="11" fill="#ffcc56"/><circle cx="613" cy="120" r="11" fill="#ffcc56"/><circle cx="613" cy="152" r="11" fill="#ffcc56"/>
+<circle cx="657" cy="120" r="12" fill="#218677"/></g>
+<text x="360" y="139" font-size="39">−20</text>
+<path d="M612 238V279H108V239" stroke="#197b6f" stroke-width="4" fill="none"/>
+<use href="#arrow" transform="translate(108 253) rotate(-90)"/>
+<rect x="180" y="251" width="360" height="52" rx="15" fill="white"/>
+<text x="360" y="286" font-size="23">新しい方策で次の指令を出す</text>
+
 </svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190" lang="ja">
+<title>距離の点をそろえ、傾きの減点だけを変える</title>
+<style>text{font:700 24px 'Hiragino Sans','Noto Sans CJK JP',sans-serif;text-anchor:middle;fill:#192f41}</style>
+<rect x="177" width="366" height="56" rx="14" fill="#fff2cc"/>
+<text x="360" y="37">１ m 進むと 10 点</text>
+<path d="M360 56V79H176V105M360 79H544V105M165 94L176 105 187 94M533 94L544 105 555 94" stroke="#218677" stroke-width="5" fill="none"/>
+<rect y="110" width="352" height="80" rx="14" fill="#e8f2fc"/>
+<rect x="368" y="110" width="352" height="80" rx="14" fill="#e6f6f2"/>
+<text x="176" y="159">傾き１度で 0.5 点引く</text><text x="544" y="159">傾き１度で４点引く</text>
+</svg>

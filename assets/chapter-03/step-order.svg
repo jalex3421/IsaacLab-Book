@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 108" lang="ja">
+<title>20 msの間に指令から観測へ進む</title>
+<style>text {font-family:"Hiragino Sans","Noto Sans CJK JP",sans-serif;fill:#192f41;font-weight:700;text-anchor:middle}</style>
+<defs>
+<path id="arrow" d="M-15 0H13M3 -10L14 0 3 10" stroke="#197b6f" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+</defs>
+<rect x="0" y="0" width="216" height="108" rx="15" fill="#fff2cc"/>
+<text x="108" y="41" font-size="25">目標を送る</text>
+<text x="108" y="84" font-size="23">40度</text>
+<use href="#arrow" transform="translate(234 54) rotate(0)"/>
+<rect x="252" y="0" width="216" height="108" rx="15" fill="#e8f2fc"/>
+<text x="360" y="41" font-size="25">物理計算</text>
+<text x="360" y="84" font-size="23">５ ms × ４回</text>
+<use href="#arrow" transform="translate(486 54) rotate(0)"/>
+<rect x="504" y="0" width="216" height="108" rx="15" fill="#e6f6f2"/>
+<text x="612" y="41" font-size="25">角度を読む</text>
+<text x="612" y="84" font-size="23">実測は何度？</text>
+
+</svg>

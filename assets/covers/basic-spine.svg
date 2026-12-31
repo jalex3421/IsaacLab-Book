@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="8mm" height="210mm" viewBox="0 0 80 2100" role="img" aria-labelledby="title desc">
-  <title id="title">NVIDIA Isaac Labではじめるロボット学習 基礎編・背表紙</title>
+  <title id="title">Isaac Labではじめるロボット学習 基礎編・背表紙</title>
   <desc id="desc">A5判の仮背幅8mmのデザイン。印刷時は用紙と綴じ方に基づいて背幅を調整する。</desc>
   <rect width="80" height="2100" fill="#ffffff"/>
   <rect width="80" height="1667" fill="#00564d"/>
@@ -7,8 +7,8 @@
   <g transform="translate(80 0) rotate(90)" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans CJK JP','Hiragino Sans','Yu Gothic',sans-serif">
     <rect x="64" y="12" width="172" height="56" rx="5" fill="#ffffff"/>
     <text x="150" y="40" font-size="43" font-weight="700" fill="#00564d">基礎編</text>
-    <text x="915" y="40" font-size="48" font-weight="700" fill="#ffffff">NVIDIA Isaac Labではじめるロボット学習</text>
+    <text x="915" y="40" font-size="48" font-weight="700" fill="#ffffff">Isaac Labではじめるロボット学習</text>
     <line x1="1575" x2="1617" y1="40" y2="40" stroke="#ffffff" stroke-width="2"/>
-    <text x="1883" y="40" fill="#00564d" font-size="24" font-weight="600">Alejandro Meza Tudela・中田継太</text>
+    <text x="1883" y="40" fill="#00564d" font-size="19" font-weight="600">Alejandro Meza Tudela・Keita Nakata</text>
   </g>
 </svg>

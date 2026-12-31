@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 215" lang="ja">
+<title>黄色はパスが指す範囲</title>
+<style>text {font-family:"Hiragino Sans","Noto Sans CJK JP",sans-serif;fill:#192f41;font-weight:700;text-anchor:middle}</style>
+<defs>
+<path id="arrow" d="M-15 0H13M3 -10L14 0 3 10" stroke="#197b6f" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+</defs>
+<rect x="0" y="0" width="345" height="215" rx="15" fill="#e8f2fc"/>
+<rect x="360" y="0" width="360" height="215" rx="15" fill="#e6f6f2"/>
+<text x="172" y="38" font-size="25">/World/Robot</text>
+<g transform="translate(172 0)" stroke="#192f41" stroke-linejoin="round" stroke-width="5">
+<path d="M-89 160V143H-52V110H-13V143H28V160Z" fill="#ffcc56"/>
+<path d="M-33 112L14 60 82 100 72 119 18 88 -16 130Z" fill="#ffcc56"/>
+<circle cx="-25" cy="119" r="14" fill="#218677"/><circle cx="17" cy="74" r="12" fill="#218677"/></g>
+<text x="172" y="196" font-size="23">ロボット全体</text>
+<text x="540" y="38" font-size="25">/World/Robot/Arm</text>
+<g transform="translate(540 0)" stroke="#192f41" stroke-linejoin="round" stroke-width="5">
+<path d="M-89 160V143H-52V110H-13V143H28V160Z" fill="#bccdd4"/>
+<path d="M-33 112L14 60 82 100 72 119 18 88 -16 130Z" fill="#ffcc56"/>
+<circle cx="-25" cy="119" r="14" fill="#218677"/><circle cx="17" cy="74" r="12" fill="#218677"/></g>
+<text x="540" y="196" font-size="23">腕だけ</text>
+
+</svg>
