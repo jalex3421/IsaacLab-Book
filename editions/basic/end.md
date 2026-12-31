@@ -6,5 +6,9 @@
 
 実際にロボットを動かしてみたい人は、付録の「最初のシミュレーション」から始めてみてください。
 
+次は、あなたが考えた練習をIsaac Labで試してみませんか？
+
+続編の **『Isaac Labではじめるロボット学習 開発編』** も執筆予定です。仮想空間にロボットを置いて、一緒に最初の一歩を踏み出しましょう。どうぞお楽しみに！
+
 - [本書の公開リポジトリ](https://github.com/jalex3421/IsaacLab-Book)
 - [第2章の実験ノート（GitHub）](https://github.com/tyukei/IsaacLab-Book-Colab)<br>https://github.com/tyukei/IsaacLab-Book-Colab
