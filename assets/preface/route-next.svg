@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 140" lang="ja">
+  <title>第3章の先にある実行と実践への道</title>
+  <style>
+    text { font-family: "Hiragino Sans", "Noto Sans CJK JP", "Yu Gothic", sans-serif; fill: #192f41; }
+    .label { font-size: 22px; font-weight: 700; }
+    .number { font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .heading { font-size: 22px; font-weight: 700; }
+    .road { fill: none; stroke: #218677; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+    .marker { fill: #fff; stroke: #218677; stroke-width: 3; }
+  </style>
+  <rect width="720" height="140" rx="18" fill="#e8f2fc"/>
+  <path class="road" d="M101 28h527"/>
+  <path d="M502 31v58" fill="none" stroke="#526b7b" stroke-width="3" stroke-dasharray="6 5"/>
+  <g fill="#218677">
+    <path d="M163 20l13 8-13 8zM332 20l13 8-13 8zM529 20l13 8-13 8z"/>
+  </g>
+  <g text-anchor="middle">
+    <g transform="translate(90 28)">
+      <rect class="marker" x="-39" y="-16" width="78" height="32" rx="16"/>
+      <text class="number" y="8">第3章</text>
+      <text class="label" y="43">役割を知る</text>
+    </g>
+    <g transform="translate(251 28)">
+      <rect class="marker" x="-39" y="-16" width="78" height="32" rx="16"/>
+      <text class="number" y="8">第4章</text>
+      <text class="label" y="43">空の場面を開く</text>
+    </g>
+    <g transform="translate(422 28)">
+      <rect class="marker" x="-39" y="-16" width="78" height="32" rx="16"/>
+      <text class="number" y="8">第5章</text>
+      <text class="label" y="43">関節を動かす</text>
+    </g>
+    <g transform="translate(617 28)">
+      <rect class="marker" x="-39" y="-16" width="78" height="32" rx="16"/>
+      <text class="number" y="8">第8章</text>
+      <text class="label" y="43">実機への課題を知る</text>
+    </g>
+  </g>
+  <rect x="33" y="89" width="654" height="40" rx="14" fill="#fff" stroke="#526b7b" stroke-width="2" stroke-dasharray="6 5"/>
+  <text class="label" x="360" y="116" text-anchor="middle">実践（未収録）　 第6章 Bittle　／　第7章 TurtleBot3</text>
+</svg>

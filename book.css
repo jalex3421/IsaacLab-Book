@@ -410,6 +410,22 @@ body:not(.chapter) {
 body:not(.chapter) > .level2 > h2 {
   string-set: chapter content();
 }
+.level1:has(#本書の読み方) > h1 {
+  font-size: 15pt;
+}
+#はじめに,
+#対象読者と前提知識 {
+  margin: 4mm 0 2mm;
+}
+#対象読者と前提知識 ~ pre {
+  break-inside: avoid;
+}
+#本書の読み方 {
+  break-before: page;
+}
+.preface-route-next {
+  margin-top: 2mm;
+}
 #目次 {
   break-before: page;
 }
