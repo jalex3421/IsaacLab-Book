@@ -16,9 +16,23 @@
 
 林道に立つ四足ロボット、床に座る人型ロボット。下の段も見てください。工場のアームと、車輪で走るロボットでは、動かす場所がずいぶん違いますね。
 
-<figure><div class="robot-photos"><div><img src="../assets/chapter-01/spot.jpg" alt="四足歩行ロボットの実写。Spot"><strong>四足歩行　Spot</strong><br>Jonte · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div><div><img src="../assets/chapter-01/nao.jpg" alt="人型ロボットの実写。NAO"><strong>人型　NAO</strong><br>Jiuguang Wang · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></div><div><img src="../assets/chapter-01/arm.jpg" alt="産業用アームロボットの実写。KUKA"><strong>産業用アーム　KUKA</strong><br>Mixabest · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></div><div><img src="../assets/chapter-01/tb.jpg" alt="車輪型ロボットの実写。TurtleBot3 Burger"><strong>車輪型　TurtleBot3 Burger</strong><br>Kuscu0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></div></div><figcaption><b>図1-1</b>４種類のロボット。写真の出典と利用条件は巻末に掲載。</figcaption></figure>
+<figure><div class="robot-photos"><div><img src="../assets/chapter-01/spot.jpg" alt="四足歩行ロボットの実写。Spot"><strong>四足歩行　Spot</strong></div><div><img src="../assets/chapter-01/nao.jpg" alt="人型ロボットの実写。NAO"><strong>人型　NAO</strong></div><div><img src="../assets/chapter-01/arm.jpg" alt="産業用アームロボットの実写。KUKA"><strong>産業用アーム　KUKA</strong></div><div><img src="../assets/chapter-01/tb.jpg" alt="車輪型ロボットの実写。TurtleBot3 Burger"><strong>車輪型　TurtleBot3 Burger</strong></div></div><figcaption><b>図1-1</b>４種類のロボット。</figcaption></figure>
 
 ここで、左上のロボットの前脚に注目してみましょう。車輪なら回し続ければ前に進めそうです。では、脚の場合はどうでしょう。
+
+<div class="image-source">出典　図1-1　Wikimedia Commons（撮影者・ライセンス）<br>Spot　Jonte（CC BY-SA 4.0）　／　NAO　Jiuguang Wang（CC BY-SA 3.0）<br>KUKA　Mixabest（CC BY-SA 3.0）　／　TurtleBot3　Kuscu0（CC BY-SA 4.0）</div>
+
+<h4 class="new">足先から、脚の付け根までたどってみよう</h4>
+
+歩行試験中の四足ロボットです。まず、手前に見える２本の脚を、地面から胴体まで指でたどってみてください。
+
+<figure class="field-single"><div><img src="../assets/chapter-01/7145328.jpg" alt="斜め前から見た四足ロボット。奥の脚が胴体に隠れている。"></div><figcaption><b>写真1-1</b>斜め前から見ると、奥の脚の付け根が胴体に隠れます。</figcaption></figure>
+
+<figure class="field-single"><div><img src="../assets/chapter-01/7145327.jpg" alt="横から見た四足ロボット。脚が途中で折れ曲がっている。"></div><figcaption><b>写真1-2</b>横から見ると、脚がどこで曲がっているかがよくわかります。</figcaption></figure>
+
+曲がったところを少し伸ばすと、足先はどちらへ動くでしょうか。次の図では、１本の脚に絞って動きを追ってみましょう。
+
+<div class="image-source">出典　写真1-1・1-2　Yuki Klein, 142nd Wing ／ DVIDS（Public Domain）</div>
 
 <h4 class="new">ロボットを歩かせるには？</h4>
 
@@ -131,7 +145,7 @@
 | 質量 | 背中に荷物を載せてもバランスを保てる？ |
 | 外力 | 横から押されたら、どの脚で踏ん張る？ |
 
-> **COLUMN　月面でロボットを歩かせてみたら？**
+> **ちょっと考えてみよう　月面でロボットを歩かせてみたら？**
 >
 > 月の重力は地球のおよそ６分の１です。仮想空間の重力だけを月と同じにして、地球で覚えた歩き方を試してみましょう。
 >
@@ -165,7 +179,7 @@
 
 体の傾きには、もう一つ使い道があります。傾きが大きくなりすぎたら転倒とみなし、練習を終えるのです。同じセンサーの値を、脚を動かす判断にも、最初からやり直す判断にも使えます。
 
-> **COLUMN　動画を止めて考えてみる**
+> **ちょっと考えてみよう　動画を止めたら、何を測る？**
 >
 > 私たちは半年ほど、海外のYouTube動画などを頼りにIsaac Labを勉強しました。歩くロボットの動画を見かけたら、片脚が浮いたところで止めてみてください。あなたなら、次の動きを決めるために何を測りますか？
 
@@ -183,7 +197,7 @@
 | 角度の正方向 | 曲げたい関節が反対に動く |
 | 角度のゼロ点 | 同じ角度を指定しても姿勢が違う |
 
-たった一つの関節でも、確認することがいくつもあります。第5章でロボットのモデルを読み解くときには、画面の関節と実機のどの部分が対応するかにも注目してみてください。
+たった一つの関節でも、確認することがいくつもあります。今後ロボットのモデルを読み解くときには、画面の関節と実機のどの部分が対応するかにも注目してみてください。
 
 ### 1.5 読み終えたときの到達点
 
@@ -193,7 +207,7 @@
 
 - 観測を受け取って行動を返す、ロボット制御の流れ。
 
-- 対応するバージョンを選び、公式サンプルを起動する方法。
+- 物理計算、カメラの画像生成、画面表示の違い。
 
 - ロボットの見た目と、物理計算に必要な設定の違い。
 
@@ -202,7 +216,7 @@
 たとえば、画面のロボットが１歩前に進んだとします。たまたま足が出たのか、歩き方を覚えたのか。見分けるには、同じ条件で練習の前と後に何度か歩かせて、転ばずに進めた距離を比べてみましょう。
 
 <!-- 制作メモ（初稿）
-**未撮影の写真：写真1-1。** 第5章の関節モデルのサンプルを起動し、モデル全体と床が見える画面を撮る。「これはモデルと物理計算の確認。学習済みの動作ではない」とキャプションを付ける。
+**未撮影の写真：写真1-3。** 第5章の関節モデルのサンプルを起動し、モデル全体と床が見える画面を撮る。「これはモデルと物理計算の確認。学習済みの動作ではない」とキャプションを付ける。
 
 撮影時は、①対象のOSとIsaac Sim／Isaac Labの版、②実行したコマンドまたは画面操作、③撮影した時点、④画面で読める成功・失敗の根拠を記録する。画面上の実際の名前と本文の例が異なる場合は、キャプションを実画面に合わせる。
 -->
